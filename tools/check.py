@@ -16,6 +16,7 @@ Fails (exit 1) on:
 from __future__ import annotations
 
 import json
+import os
 import re
 import sys
 from html.parser import HTMLParser
@@ -24,6 +25,8 @@ from urllib.parse import urlparse, unquote
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
+# Same as tools/build.py: set when checking a build made for a sub-path (GitHub Pages).
+BASE = os.environ.get("SITE_BASE", "").rstrip("/")
 
 
 class PageScan(HTMLParser):
@@ -39,7 +42,9 @@ class PageScan(HTMLParser):
         a = dict(attrs)
         if "id" in a:
             self.ids.add(a["id"])
-        for k in a:
+        for k, v in a.items():
+            if v and ("{{" in v or "}}" in v):
+                self.problems.append(f"leftover template token in {tag} {k}=: {v[:60]}")
             if k.startswith("on"):
                 self.problems.append(f"inline event handler {k}= on <{tag}>")
         if tag == "h1":
@@ -82,6 +87,10 @@ def resolve(ref: str, page: Path) -> tuple[Path | None, str]:
     if u.scheme or ref.startswith(("mailto:", "tel:", "#", "//")):
         return None, ""
     path = unquote(u.path)
+    if BASE and path.startswith("/"):
+        if not (path == BASE or path.startswith(BASE + "/")):
+            return DIST / "__outside_base__", ""  # root-relative link that skipped the base path
+        path = path[len(BASE):] or "/"
     target = (DIST / path.lstrip("/")) if path.startswith("/") else (page.parent / path)
     if path.endswith("/") or target.is_dir():
         target = target / "index.html"

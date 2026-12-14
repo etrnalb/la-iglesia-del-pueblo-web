@@ -1,6 +1,6 @@
 <!--
 title: Sermones y multimedia
-description: Mira sermones completos del Pastor Ruben Villarreal, alabanza de Pueblo's Worship y videos especiales de La Iglesia del Pueblo.
+description: Mira sermones completos del Pastor Ruben Villarreal en español y en inglés, alabanza de Pueblo's Worship y videos especiales de La Iglesia del Pueblo.
 nav: media
 -->
 <section class="page-hero">
@@ -13,13 +13,14 @@ nav: media
 
 <section class="section section--tight">
   <div class="container">
-    {{ featured:sermones }}
+    {{ featured:sermones:eager }}
   </div>
 </section>
 
 <div class="tabs-bar">
   <nav class="container tabs" aria-label="Secciones de multimedia">
     <a href="#sermones">Sermones</a>
+    <a href="#english" lang="en">In English</a>
     <a href="#adoracion">Adoración</a>
     <a href="#videos">Videos</a>
   </nav>
@@ -35,7 +36,21 @@ nav: media
   </div>
 </section>
 
-<section class="section section--tint" id="adoracion" aria-labelledby="adoracion-titulo">
+<section class="section section--tint" id="english" lang="en" aria-labelledby="english-titulo">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <div>
+        <p class="eyebrow">Pueblo's Church</p>
+        <h2 id="english-titulo" class="section__title">Sermons in English</h2>
+        <p>Join us {{ svc.english.day_en }} at {{ svc.english.time }} for our English service.</p>
+      </div>
+      <a class="link-arrow" href="{{ site.social.youtube_en }}" target="_blank" rel="noopener noreferrer">More on YouTube</a>
+    </header>
+    {{ media:sermons_en }}
+  </div>
+</section>
+
+<section class="section" id="adoracion" aria-labelledby="adoracion-titulo">
   <div class="container">
     <header class="section__header">
       <h2 id="adoracion-titulo" class="section__title">Adoración</h2>
@@ -44,7 +59,7 @@ nav: media
   </div>
 </section>
 
-<section class="section" id="videos" aria-labelledby="videos-titulo">
+<section class="section section--tint" id="videos" aria-labelledby="videos-titulo">
   <div class="container">
     <header class="section__header">
       <h2 id="videos-titulo" class="section__title">Videos especiales</h2>

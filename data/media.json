@@ -1,52 +1,388 @@
 {
-  "_comment": "Agrega videos nuevos AL PRINCIPIO de cada lista. 'id' es el ID de YouTube (lo que va después de v= en el enlace).",
+  "_comment": "tools/update_videos.py adds new uploads automatically from both YouTube channels. You can also add videos by hand at the TOP of a list. 'id' is the 11-character YouTube ID.",
   "sermones": [
-    { "id": "BXL3brpr5lM", "title": "Yo Soy - El Camino, la Verdad y la Vida / La Vid Verdadera", "speaker": "Pastor Ruben Villarreal", "series": "Yo Soy" },
-    { "id": "35wPKIQNSm8", "title": "Yo Soy - La Resurrección y la Vida", "speaker": "Pastor Ruben Villarreal", "series": "Yo Soy" },
-    { "id": "GrCEfyGMZCY", "title": "Yo Soy - En Medio de la Tormenta", "speaker": "Pastor Ruben Villarreal", "series": "Yo Soy" },
-    { "id": "wS2WpmT9tQE", "title": "Yo Soy - El Buen Pastor", "speaker": "Pastor Ruben Villarreal", "series": "Yo Soy" },
-    { "id": "8bKInqhhueA", "title": "Yo Soy - La Puerta", "speaker": "Pastor Ruben Villarreal", "series": "Yo Soy" },
-    { "id": "dvBY1SOEOEY", "title": "Yo Soy - La Luz del Mundo", "speaker": "Pastor Ruben Villarreal", "series": "Yo Soy" },
-    { "id": "y1FLx2Zweqw", "title": "Yo Soy - El Pan de Vida", "speaker": "Pastor Ruben Villarreal", "series": "Yo Soy" },
-    { "id": "0Yg-g7zXdqQ", "title": "Yo Soy - ¿Quién es Jesús?", "speaker": "Pastor Ruben Villarreal", "series": "Yo Soy" },
-    { "id": "wO00CiDhl4Y", "title": "Juntos - Nunca Fuimos Llamados a Seguir a Jesús Solos", "speaker": "Pastor Ruben Villarreal", "series": "Juntos" },
-    { "id": "JmogagsbJoI", "title": "Ora - Aprendiendo a Hablar con Dios", "speaker": "Pastor Ruben Villarreal", "series": "Ora" },
-    { "id": "0etQtjgC7CI", "title": "La Palabra - Edificando Tu Vida Sobre la Verdad", "speaker": "Pastor Ruben Villarreal", "series": "La Palabra" },
-    { "id": "_0F-3d2Vd1c", "title": "Sígueme: El Llamado de un Discípulo", "speaker": "Pastor Ruben Villarreal", "series": "Sígueme" },
-    { "id": "mm77_hkCbqo", "title": "Apartados para la Misión de Dios", "speaker": "Pastor Ruben Villarreal", "series": "" },
-    { "id": "hTV3Ugc2jUU", "title": "Enviados para Hacer la Diferencia", "speaker": "Pastor Ruben Villarreal", "series": "" },
-    { "id": "yglY8toI9HY", "title": "Tu Historia Importa", "speaker": "Pastor Ruben Villarreal", "series": "" }
+    {
+      "id": "iyuVXMqM648",
+      "title": "El Regalo De Su Paz",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-12-13",
+      "published": "2026-12-13T15:45:09+00:00"
+    },
+    {
+      "id": "o3U2SKkP2q0",
+      "title": "El Regalo de Salvación",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-12-07",
+      "published": "2026-12-07T05:47:41+00:00"
+    },
+    {
+      "id": "2dobOf1MM8M",
+      "title": "Renueva Tu Mente",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-30",
+      "published": "2026-11-30T05:40:57+00:00"
+    },
+    {
+      "id": "k9yUHnokJgc",
+      "title": "Semana 3 - Encontrando Paz En Cada Temporada",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-23",
+      "published": "2026-11-23T06:05:04+00:00"
+    },
+    {
+      "id": "VCUXFYFbq20",
+      "title": "No Creas las Mentiras: ¿Quién te Dijo Eso?",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-19",
+      "published": "2026-11-19T00:00:07+00:00"
+    },
+    {
+      "id": "vlmKOxH0mLg",
+      "title": "Invitado Especial",
+      "speaker": "Pastor Eddie Turner",
+      "date": "2026-11-16",
+      "published": "2026-11-16T07:29:32+00:00"
+    },
+    {
+      "id": "BXL3brpr5lM",
+      "title": "Yo Soy - El Camino, la Verdad y la Vida / La Vid Verdadera",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Yo Soy"
+    },
+    {
+      "id": "35wPKIQNSm8",
+      "title": "Yo Soy - La Resurrección y la Vida",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Yo Soy"
+    },
+    {
+      "id": "GrCEfyGMZCY",
+      "title": "Yo Soy - En Medio de la Tormenta",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Yo Soy"
+    },
+    {
+      "id": "wS2WpmT9tQE",
+      "title": "Yo Soy - El Buen Pastor",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Yo Soy"
+    },
+    {
+      "id": "8bKInqhhueA",
+      "title": "Yo Soy - La Puerta",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Yo Soy"
+    },
+    {
+      "id": "dvBY1SOEOEY",
+      "title": "Yo Soy - La Luz del Mundo",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Yo Soy"
+    },
+    {
+      "id": "y1FLx2Zweqw",
+      "title": "Yo Soy - El Pan de Vida",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Yo Soy"
+    },
+    {
+      "id": "0Yg-g7zXdqQ",
+      "title": "Yo Soy - ¿Quién es Jesús?",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Yo Soy"
+    },
+    {
+      "id": "wO00CiDhl4Y",
+      "title": "Juntos - Nunca Fuimos Llamados a Seguir a Jesús Solos",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Juntos"
+    },
+    {
+      "id": "JmogagsbJoI",
+      "title": "Ora - Aprendiendo a Hablar con Dios",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Ora"
+    },
+    {
+      "id": "0etQtjgC7CI",
+      "title": "La Palabra - Edificando Tu Vida Sobre la Verdad",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "La Palabra"
+    },
+    {
+      "id": "_0F-3d2Vd1c",
+      "title": "Sígueme: El Llamado de un Discípulo",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": "Sígueme"
+    },
+    {
+      "id": "mm77_hkCbqo",
+      "title": "Apartados para la Misión de Dios",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": ""
+    },
+    {
+      "id": "hTV3Ugc2jUU",
+      "title": "Enviados para Hacer la Diferencia",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": ""
+    },
+    {
+      "id": "yglY8toI9HY",
+      "title": "Tu Historia Importa",
+      "speaker": "Pastor Ruben Villarreal",
+      "series": ""
+    }
+  ],
+  "sermons_en": [
+    {
+      "id": "DNEFvO459yI",
+      "title": "The Gift of His Peace",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-12-13",
+      "published": "2026-12-13T17:29:42+00:00"
+    },
+    {
+      "id": "-Znw8SoCuhg",
+      "title": "The Gift of Salvation",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-12-07",
+      "published": "2026-12-07T07:34:13+00:00"
+    },
+    {
+      "id": "-OFF6qP5538",
+      "title": "Renew Your Mind",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-30",
+      "published": "2026-11-30T07:43:30+00:00"
+    },
+    {
+      "id": "DdCBiVT-IeE",
+      "title": "Set Apart for God's Mission",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-25",
+      "published": "2026-11-25T22:00:36+00:00"
+    },
+    {
+      "id": "1ev7iirqrdA",
+      "title": "Finding Peace In Every Season",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-23",
+      "published": "2026-11-23T07:48:11+00:00"
+    },
+    {
+      "id": "iccGDHCxWFA",
+      "title": "Sent to Make a Difference",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-17",
+      "published": "2026-11-17T18:00:14+00:00"
+    },
+    {
+      "id": "phZdKpFxZcM",
+      "title": "Special Guest",
+      "speaker": "Pastor Eddie Turner",
+      "date": "2026-11-16",
+      "published": "2026-11-16T08:19:41+00:00"
+    },
+    {
+      "id": "WEpGu9reoWM",
+      "title": "Week 2 - The Battle in your Mind: Who Told you that?",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-09",
+      "published": "2026-11-09T07:41:22+00:00"
+    },
+    {
+      "id": "OqINNIhkoFk",
+      "title": "Week 1 - Don't Believe The Lies",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-11-02",
+      "published": "2026-11-02T08:02:42+00:00"
+    },
+    {
+      "id": "r7prKGyi45Y",
+      "title": "Your Story Matters",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-10-29",
+      "published": "2026-10-29T21:00:19+00:00"
+    },
+    {
+      "id": "gU6w6HptX38",
+      "title": "I Am - The Way, The Truth and The Life/ The True Wine",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-10-26",
+      "published": "2026-10-26T06:45:38+00:00"
+    },
+    {
+      "id": "7oHLN9qgkLg",
+      "title": "Empowered to Share",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-10-20",
+      "published": "2026-10-20T21:00:15+00:00"
+    },
+    {
+      "id": "h3pmJJ5iNeY",
+      "title": "I Am - The Resurrection and the Life",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-10-19",
+      "published": "2026-10-19T06:46:43+00:00"
+    },
+    {
+      "id": "4d27UzWOGQs",
+      "title": "I Am - In The Storm",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-10-12",
+      "published": "2026-10-12T07:10:51+00:00"
+    },
+    {
+      "id": "nC-EdLjq66Y",
+      "title": "I Am - The Good Shepherd",
+      "speaker": "Pastor Ruben Villarreal",
+      "date": "2026-10-05",
+      "published": "2026-10-05T06:47:42+00:00"
+    }
   ],
   "adoracion": [
-    { "id": "OSIlvwIaMHg", "title": "Medley Coritos", "speaker": "Pueblo's Worship" },
-    { "id": "QoY51gnvRTg", "title": "Abre los Cielos", "speaker": "Pueblo's Worship" },
-    { "id": "mHfZ1c9i-eE", "title": "¿Quién Podrá? / Yeshúa", "speaker": "Pueblo's Worship" },
-    { "id": "Qppxh-J-ADM", "title": "Clamo a Cristo", "speaker": "Pueblo's Worship" },
-    { "id": "9fF0yMH2Cj0", "title": "Tu Amor Por Mí (Medley)", "speaker": "Pueblo's Worship" },
-    { "id": "Ujsepj8JI4k", "title": "Jesús en el Centro", "speaker": "Pueblo's Worship" },
-    { "id": "QApIZpI4Jjw", "title": "Noche de Alabanza y Adoración | 06-22-2024 En Vivo", "speaker": "La Iglesia del Pueblo" },
-    { "id": "UIzSyqSK0fE", "title": "En el Nombre de Jesús / In Jesus' Name", "speaker": "Pueblo's Worship" },
-    { "id": "FhsxthT7zi8", "title": "Tu Fidelidad", "speaker": "Pueblo's Worship" },
-    { "id": "MpP0KiSWtNI", "title": "Noche de Adoración con Jaime Jiménez", "speaker": "La Iglesia del Pueblo" },
-    { "id": "0byquszCTAo", "title": "Way Maker / Cadenas Romper", "speaker": "Pueblo's Worship" },
-    { "id": "cVyX7iEuceE", "title": "Cuán Grande es Dios / Cuán Grande es Él", "speaker": "Pueblo's Worship" },
-    { "id": "O2OOqUsiUPg", "title": "Nuestro Salvador", "speaker": "Pueblo's Worship" }
+    {
+      "id": "OSIlvwIaMHg",
+      "title": "Medley Coritos",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "QoY51gnvRTg",
+      "title": "Abre los Cielos",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "mHfZ1c9i-eE",
+      "title": "¿Quién Podrá? / Yeshúa",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "Qppxh-J-ADM",
+      "title": "Clamo a Cristo",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "9fF0yMH2Cj0",
+      "title": "Tu Amor Por Mí (Medley)",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "Ujsepj8JI4k",
+      "title": "Jesús en el Centro",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "QApIZpI4Jjw",
+      "title": "Noche de Alabanza y Adoración | 06-22-2024 En Vivo",
+      "speaker": "La Iglesia del Pueblo"
+    },
+    {
+      "id": "UIzSyqSK0fE",
+      "title": "En el Nombre de Jesús / In Jesus' Name",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "FhsxthT7zi8",
+      "title": "Tu Fidelidad",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "MpP0KiSWtNI",
+      "title": "Noche de Adoración con Jaime Jiménez",
+      "speaker": "La Iglesia del Pueblo"
+    },
+    {
+      "id": "0byquszCTAo",
+      "title": "Way Maker / Cadenas Romper",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "cVyX7iEuceE",
+      "title": "Cuán Grande es Dios / Cuán Grande es Él",
+      "speaker": "Pueblo's Worship"
+    },
+    {
+      "id": "O2OOqUsiUPg",
+      "title": "Nuestro Salvador",
+      "speaker": "Pueblo's Worship"
+    }
   ],
   "videos": [
-    { "id": "Pq1l9Osh-IM", "title": "Homenaje a las Madres", "speaker": "La Iglesia del Pueblo" },
-    { "id": "HzDwRxSMSR8", "title": "PAPÁ - Homenaje a los Padres", "speaker": "La Iglesia del Pueblo" },
-    { "id": "JhSt1j1sgOU", "title": "La Pascua Judía y la Noche de los Primogénitos - Bolaínez y Rabino Kogan", "speaker": "La Iglesia del Pueblo" },
-    { "id": "eGv_SuRkBN8", "title": "Fin de Año 2019", "speaker": "La Iglesia del Pueblo" },
-    { "id": "Vusqb29Im0k", "title": "Las 7 Palabras 2016", "speaker": "La Iglesia del Pueblo" },
-    { "id": "tQThGMh6hSQ", "title": "La Boda de Ruben y Nallely Villarreal", "speaker": "La Iglesia del Pueblo" },
-    { "id": "QEU1YWOyDUc", "title": "Me Da Más Hambre", "speaker": "Amor y Humildad" },
-    { "id": "hO4UaNLOJZc", "title": "Jesús se Acordó de Mí", "speaker": "Relámpagos de Cristo" },
-    { "id": "vurusMueYp8", "title": "Le Dije al Maestro", "speaker": "Rosalio Martínez" },
-    { "id": "CWus_Cx8y4k", "title": "Si Tuvieras Fe", "speaker": "Silas" },
-    { "id": "I2l7xvTY3tw", "title": "Yo Danzo como David", "speaker": "Silas" },
-    { "id": "R_SvPveamoA", "title": "Deja que te Toque el Señor / La Machaca", "speaker": "Relámpagos de Cristo" },
-    { "id": "t2eux_smu-Y", "title": "Cadena de Coros", "speaker": "Noé Campos" },
-    { "id": "uwJvMbWXv8o", "title": "Qué Bueno es Alabarte Jehová", "speaker": "Noé Campos" },
-    { "id": "KbArw5MLbkA", "title": "Gracias a Dios", "speaker": "Noé Campos" }
+    {
+      "id": "Pq1l9Osh-IM",
+      "title": "Homenaje a las Madres",
+      "speaker": "La Iglesia del Pueblo"
+    },
+    {
+      "id": "HzDwRxSMSR8",
+      "title": "PAPÁ - Homenaje a los Padres",
+      "speaker": "La Iglesia del Pueblo"
+    },
+    {
+      "id": "JhSt1j1sgOU",
+      "title": "La Pascua Judía y la Noche de los Primogénitos - Bolaínez y Rabino Kogan",
+      "speaker": "La Iglesia del Pueblo"
+    },
+    {
+      "id": "eGv_SuRkBN8",
+      "title": "Fin de Año 2019",
+      "speaker": "La Iglesia del Pueblo"
+    },
+    {
+      "id": "Vusqb29Im0k",
+      "title": "Las 7 Palabras 2016",
+      "speaker": "La Iglesia del Pueblo"
+    },
+    {
+      "id": "tQThGMh6hSQ",
+      "title": "La Boda de Ruben y Nallely Villarreal",
+      "speaker": "La Iglesia del Pueblo"
+    },
+    {
+      "id": "QEU1YWOyDUc",
+      "title": "Me Da Más Hambre",
+      "speaker": "Amor y Humildad"
+    },
+    {
+      "id": "hO4UaNLOJZc",
+      "title": "Jesús se Acordó de Mí",
+      "speaker": "Relámpagos de Cristo"
+    },
+    {
+      "id": "vurusMueYp8",
+      "title": "Le Dije al Maestro",
+      "speaker": "Rosalio Martínez"
+    },
+    {
+      "id": "CWus_Cx8y4k",
+      "title": "Si Tuvieras Fe",
+      "speaker": "Silas"
+    },
+    {
+      "id": "I2l7xvTY3tw",
+      "title": "Yo Danzo como David",
+      "speaker": "Silas"
+    },
+    {
+      "id": "R_SvPveamoA",
+      "title": "Deja que te Toque el Señor / La Machaca",
+      "speaker": "Relámpagos de Cristo"
+    },
+    {
+      "id": "t2eux_smu-Y",
+      "title": "Cadena de Coros",
+      "speaker": "Noé Campos"
+    },
+    {
+      "id": "uwJvMbWXv8o",
+      "title": "Qué Bueno es Alabarte Jehová",
+      "speaker": "Noé Campos"
+    },
+    {
+      "id": "KbArw5MLbkA",
+      "title": "Gracias a Dios",
+      "speaker": "Noé Campos"
+    }
   ]
 }

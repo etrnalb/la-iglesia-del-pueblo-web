@@ -7,14 +7,13 @@
   <meta name="referrer" content="strict-origin-when-cross-origin">
   <title>{{ page.title }} | {{ site.name }}</title>
   <meta name="description" content="{{ page.description }}">
-  <link rel="canonical" href="{{ page.canonical }}">
+  {{ raw:page.seo }}
   <meta name="theme-color" content="#0b1d33">
 
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="{{ site.name }}">
   <meta property="og:title" content="{{ page.title }} | {{ site.name }}">
   <meta property="og:description" content="{{ page.description }}">
-  <meta property="og:url" content="{{ page.canonical }}">
   <meta property="og:image" content="{{ site.url }}/assets/img/og-image.jpg">
   <meta property="og:locale" content="es_US">
   <meta name="twitter:card" content="summary_large_image">

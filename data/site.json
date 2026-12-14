@@ -14,66 +14,100 @@
   "phone": "713-920-1840",
   "phone_href": "+17139201840",
   "email": "info@lidp.org",
+  "prayer_email": "info@lidp.org",
+  "prayer_email_note": "Change prayer_email to a pastors-only address when the church provides one.",
   "giving_url": "https://tithe.ly/give?c=447289",
   "social": {
     "facebook": "https://www.facebook.com/LIDP1981/",
     "instagram": "https://www.instagram.com/laiglesiadelpueblo81/",
-    "youtube": "https://www.youtube.com/@laiglesiadelpueblo81"
+    "youtube": "https://www.youtube.com/@laiglesiadelpueblo81",
+    "youtube_en": "https://www.youtube.com/@puebloschurch"
+  },
+  "youtube_channels": {
+    "es": {
+      "id": "UC1ooyIcnZIKahQVwpqpfJdw",
+      "handle": "@laiglesiadelpueblo81"
+    },
+    "en": {
+      "id": "UCz9sCPmffuYTGih9HicCo7w",
+      "handle": "@puebloschurch"
+    }
   },
   "services": [
     {
+      "key": "prayer",
       "day": "Sábado",
       "time": "8:00 a.m.",
       "name": "Servicio de Oración",
-      "lang": "es"
+      "lang": "es",
+      "days": "sábados",
+      "day_en": "Saturdays"
     },
     {
+      "key": "saturday",
       "day": "Sábado",
       "time": "7:00 p.m.",
       "name": "Servicio General",
-      "lang": "es"
+      "lang": "es",
+      "days": "sábados",
+      "day_en": "Saturdays"
     },
     {
+      "key": "sunday_early",
       "day": "Domingo",
       "time": "8:00 a.m.",
       "name": "Servicio General",
-      "lang": "es"
+      "lang": "es",
+      "days": "domingos",
+      "day_en": "Sundays"
     },
     {
+      "key": "sunday",
       "day": "Domingo",
       "time": "10:00 a.m.",
       "name": "Servicio General",
-      "lang": "es"
+      "lang": "es",
+      "days": "domingos",
+      "day_en": "Sundays"
     },
     {
+      "key": "english",
       "day": "Domingo",
       "time": "12:00 p.m.",
       "name": "English Service",
-      "lang": "en"
+      "lang": "en",
+      "days": "domingos",
+      "day_en": "Sundays"
     }
   ],
-  "ministries": [
-    {
+  "ministries": {
+    "puebloschurch": {
       "name": "Pueblo's Church",
       "url": "https://puebloschurch.org",
-      "summary": "Nuestro ministerio en inglés. Servicio los domingos a las 12:00 p.m."
+      "display_url": "puebloschurch.org"
     },
-    {
+    "escuela": {
       "name": "Escuela Cristiana Real de Pueblo",
       "url": "https://www.myprcs.org",
-      "phone": "713-920-1308"
+      "display_url": "myprcs.org",
+      "phone": "713-920-1308",
+      "phone_href": "+17139201308"
     },
-    {
+    "radio": {
       "name": "Radio Aleluya",
       "url": "https://radioaleluya.org",
-      "phone": "713-589-1336"
+      "display_url": "radioaleluya.org",
+      "phone": "713-589-1336",
+      "phone_href": "+17135891336"
     },
-    {
+    "tv": {
       "name": "Aleluya TV",
       "url": "https://aleluyatv.org",
-      "phone": "713-589-1336"
+      "display_url": "aleluyatv.org",
+      "phone": "713-589-1336",
+      "phone_href": "+17135891336"
     }
-  ],
+  },
   "redirects": {
     "sobre-nosotros": "/historia/",
     "multimedia-y-eventos": "/sermones/",

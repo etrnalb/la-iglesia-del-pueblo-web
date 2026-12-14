@@ -22,7 +22,7 @@ python3 -m http.server -d dist 8000 # open http://localhost:8000
 | I want to… | Edit |
 |---|---|
 | Change service times, phone, email, address, social links, giving link | `data/site.json` |
-| Add a new sermon or worship video | `data/media.json`: add `{ "id": "YouTubeID", "title": "…", "speaker": "…" }` at the **top** of the list |
+| Add a new sermon or worship video | Nothing: new uploads on **@laiglesiadelpueblo81** (Spanish) and **@puebloschurch** (English) are added automatically every 3 hours. To add one by hand, put `{ "id": "YouTubeID", "title": "…", "speaker": "…" }` in `data/media.json` |
 | Change a page's text | `src/pages/<page>.html` |
 | Change the menu or footer | `src/partials/header.html`, `src/partials/footer.html` |
 | Change colors or fonts | the `:root` block at the top of `assets/css/styles.css` |
@@ -30,8 +30,12 @@ python3 -m http.server -d dist 8000 # open http://localhost:8000
 
 ## Pages
 
-Inicio · Historia · Lo que creemos · Pastores · Credo · Ministerios · Sermones (sermons, worship, videos) · Visítanos (times, map, contact) · Oración (prayer requests) · Noticias · 404.
+Inicio · Historia · Lo que creemos · Pastores · Credo · Ministerios · Sermones (Spanish sermons, English sermons, worship, videos) · Visítanos (times, map, contact) · Oración (prayer requests) · Noticias · 404.
 Old WordPress addresses (`/sobre-nosotros/`, `/calendario/`, `/adoracion/`, `/videos/`, `/multimedia-y-eventos/`) redirect to the new pages.
+
+## Automatic YouTube videos
+
+`.github/workflows/update-videos.yml` runs `tools/update_videos.py` every 3 hours. It reads the public feed of each channel in `data/site.json` → `youtube_channels` (no API key), sorts new uploads into **Sermones**, **Sermons in English** or **Adoración** by title, keeps one copy of each sermon (the newest upload), commits `data/media.json` and republishes the site. Run it now from the Actions tab ("Run workflow"), or locally with `python3 tools/update_videos.py --dry-run`. To undo a wrong video, delete its entry from `data/media.json` (or revert the bot's commit).
 
 ## Working together
 

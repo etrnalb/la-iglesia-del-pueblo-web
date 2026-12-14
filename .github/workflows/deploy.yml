@@ -8,15 +8,14 @@ on:
   push:
     branches: [main]
   workflow_dispatch:
+  workflow_call:   # used by update-videos.yml after it commits new videos
+    inputs:
+      ref:
+        type: string
+        default: ""
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
-
-concurrency:
-  group: pages
-  cancel-in-progress: false
 
 jobs:
   build:
@@ -24,6 +23,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ inputs.ref || github.sha }}
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
@@ -31,7 +32,7 @@ jobs:
       - id: pages
         uses: actions/configure-pages@v5
       # Rebuild with the Pages sub-path (empty once a custom domain is set).
-      - run: python3 tools/build.py
+      - run: python3 tools/build.py && python3 tools/check.py
         env:
           SITE_BASE: ${{ steps.pages.outputs.base_path }}
       - uses: actions/upload-pages-artifact@v3
@@ -40,6 +41,12 @@ jobs:
   deploy:
     needs: build
     runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     environment:
       name: github-pages
       url: ${{ steps.deployment.outputs.page_url }}

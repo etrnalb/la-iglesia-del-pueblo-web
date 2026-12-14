@@ -16,6 +16,11 @@ This file tracks what still needs the church's input and every wording change ma
 9. **School and radio text** said "durante los últimos quince/trece años", which is out of date. The new text says "desde entonces". OK?
 10. **News:** the second article's date reads "3 de julio del 201?" on the old site and was dropped. Know the year?
 11. **Prayer page:** the old page was empty. The new intro text and Filipenses 4:6 were added. Please approve or change them.
+12. **Prayer requests:** they go to `info@lidp.org`, and the form tells people so. Is there a pastors-only address for prayer requests? Set it as `prayer_email` in `data/site.json`. The checkbox now asks for confidential handling instead of promising "solo para los pastores".
+13. **Name spelling:** the history page says "Roberto **Rubén** Villarreal"; the bios say "Ruben". Which is correct?
+14. **Tú or usted?** The home page mixes "Conozca… su vida" (usted) with "Ven… te haremos bien" (tú). Should the site use one form throughout?
+15. **Historia wording:** "El siguiente servicio las únicas personas allí eran…" reads better as "En el siguiente servicio, las únicas personas allí eran…". OK to change?
+16. **Sermon videos:** the Spanish channel often has 2-3 uploads of the same sermon (Saturday live, Sunday 10 a.m. live, pre-recorded). The site keeps the newest one. Is there a version you prefer to show?
 
 ## Formularios (forms)
 
@@ -62,4 +67,5 @@ To receive submissions directly, pick a form service the church controls (for ex
 - Pastor Roberto's bio: "la Royal Christian School de Pueblo" → "la Escuela Cristiana Real de Pueblo" (same name as elsewhere)
 
 ### Noticias
+- The old summary said the English service is now at 12:30 p.m.; the new site fills in the current time from `data/site.json` (12:00 p.m.). See question 1.
 - The Houston Chronicle photo is used only as the thumbnail for its own article, as on the old site. Don't reuse it elsewhere: the newspaper likely owns the copyright.

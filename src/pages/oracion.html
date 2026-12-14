@@ -1,6 +1,6 @@
 <!--
 title: Oración
-description: Envía tu petición de oración a La Iglesia del Pueblo. Nuestro equipo orará por ti. Servicio de oración los sábados a las 8:00 a.m.
+description: Envía tu petición de oración a La Iglesia del Pueblo. Nuestro equipo orará por ti. Servicio de oración los {{ svc.prayer.days }} a las {{ svc.prayer.time }}
 nav: oracion
 -->
 <section class="page-hero">
@@ -20,12 +20,12 @@ nav: oracion
       </blockquote>
       <div class="panel panel--flat">
         <h2 class="panel__title">Servicio de oración</h2>
-        <p>Únete a nosotros los <strong>sábados a las 8:00 a.m.</strong> para orar juntos.</p>
+        <p>Únete a nosotros los <strong>{{ svc.prayer.days }} a las {{ svc.prayer.time }}</strong> para orar juntos.</p>
         <p>¿Prefieres hablar con alguien? Llámanos al <a href="tel:{{ site.phone_href }}">{{ site.phone }}</a>.</p>
       </div>
     </div>
 
-    <form class="form panel" data-mailto-form data-to="{{ site.email }}" data-subject="Petición de oración" novalidate>
+    <form class="form panel" data-mailto-form data-to="{{ site.prayer_email }}" data-subject="Petición de oración" novalidate>
       <h2 class="panel__title">Petición de oración</h2>
       <div class="form__row">
         <label for="po-nombre">Nombre <span class="form__optional">(opcional)</span></label>
@@ -41,11 +41,12 @@ nav: oracion
       </div>
       <div class="form__check">
         <input id="po-privado" name="privado" type="checkbox" value="Sí">
-        <label for="po-privado">Mantener mi petición confidencial (solo para los pastores)</label>
+        <label for="po-privado">Por favor, trate mi petición con confidencialidad</label>
       </div>
+      <p class="form__hint">Tu petición se envía por correo electrónico a <a href="mailto:{{ site.prayer_email }}">{{ site.prayer_email }}</a> desde tu propio programa de correo. No se guarda en este sitio.</p>
       <p class="form__status" role="status" aria-live="polite" data-form-status></p>
       <button class="btn btn--primary" type="submit">Enviar petición</button>
-      <noscript><p>También puedes escribirnos a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p></noscript>
+      <noscript><p>También puedes escribirnos a <a href="mailto:{{ site.prayer_email }}">{{ site.prayer_email }}</a>.</p></noscript>
     </form>
   </div>
 </section>

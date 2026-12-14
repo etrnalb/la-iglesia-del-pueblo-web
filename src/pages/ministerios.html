@@ -16,8 +16,8 @@ nav: ministerios
       <div class="ministry__logo ministry__logo--text" lang="en">Pueblo's Church</div>
       <div class="ministry__body">
         <h2 class="ministry__name" lang="en">Pueblo's Church</h2>
-        <p>Nuestro ministerio en inglés. Te esperamos los domingos a las 12:00 p.m.</p>
-        <p class="ministry__links"><a class="link-arrow" href="https://puebloschurch.org" target="_blank" rel="noopener noreferrer">puebloschurch.org</a></p>
+        <p>Nuestro ministerio en inglés. Te esperamos los {{ svc.english.days }} a las {{ svc.english.time }}</p>
+        <p class="ministry__links"><a class="link-arrow" href="{{ site.ministries.puebloschurch.url }}" target="_blank" rel="noopener noreferrer">{{ site.ministries.puebloschurch.display_url }}</a></p>
       </div>
     </article>
 
@@ -27,8 +27,8 @@ nav: ministerios
         <h2 class="ministry__name">Escuela Cristiana Real de Pueblo</h2>
         <p>La Escuela Cristiana Real de Pueblo fue fundada en 1999 por el pastor Roberto Ruben Villarreal, con el propósito de no sólo enseñar a los estudiantes las asignaturas requeridas por el estado de Texas, sino también instruirlos en el camino de nuestro Señor Jesucristo. Desde entonces, la Escuela Cristiana Real de Pueblo ha estado sirviendo a la comunidad de Pasadena y sus alrededores.</p>
         <p class="ministry__links">
-          <a href="tel:+17139201308">713-920-1308</a>
-          <a class="link-arrow" href="https://www.myprcs.org" target="_blank" rel="noopener noreferrer">myprcs.org</a>
+          <a href="tel:{{ site.ministries.escuela.phone_href }}">{{ site.ministries.escuela.phone }}</a>
+          <a class="link-arrow" href="{{ site.ministries.escuela.url }}" target="_blank" rel="noopener noreferrer">{{ site.ministries.escuela.display_url }}</a>
         </p>
       </div>
     </article>
@@ -39,8 +39,8 @@ nav: ministerios
         <h2 class="ministry__name">Radio Aleluya</h2>
         <p>Radio Aleluya salió al aire en marzo de 2001. Desde entonces, Radio Aleluya ha ministrado las 24 horas del día, los 7 días de la semana, no sólo a la ciudad de Houston y sus alrededores, sino también a una gran parte del sureste de Texas y a varias partes del mundo a través de internet.</p>
         <p class="ministry__links">
-          <a href="tel:+17135891336">713-589-1336</a>
-          <a class="link-arrow" href="https://radioaleluya.org" target="_blank" rel="noopener noreferrer">radioaleluya.org</a>
+          <a href="tel:{{ site.ministries.radio.phone_href }}">{{ site.ministries.radio.phone }}</a>
+          <a class="link-arrow" href="{{ site.ministries.radio.url }}" target="_blank" rel="noopener noreferrer">{{ site.ministries.radio.display_url }}</a>
         </p>
       </div>
     </article>
@@ -52,8 +52,8 @@ nav: ministerios
         <p>Aleluya TV, canal 30.1, comenzó oficialmente su transmisión el 1 de enero de 2012. Con predicaciones, programación original y especial, y videos musicales las 24 horas del día, Aleluya TV está llevando la Buena Nueva de Jesucristo a la ciudad de Houston, y al mundo a través de internet.</p>
         <p>¿Le interesa tener un programa en Aleluya TV? Llámenos o visite nuestro sitio.</p>
         <p class="ministry__links">
-          <a href="tel:+17135891336">713-589-1336</a>
-          <a class="link-arrow" href="https://aleluyatv.org" target="_blank" rel="noopener noreferrer">aleluyatv.org</a>
+          <a href="tel:{{ site.ministries.tv.phone_href }}">{{ site.ministries.tv.phone }}</a>
+          <a class="link-arrow" href="{{ site.ministries.tv.url }}" target="_blank" rel="noopener noreferrer">{{ site.ministries.tv.display_url }}</a>
         </p>
       </div>
     </article>

@@ -7,7 +7,14 @@
   var nav = document.querySelector("[data-nav]");
   var desktop = window.matchMedia("(min-width: 960px)");
 
+  var subToggles = document.querySelectorAll("[data-sub-toggle]");
+
+  function closeSubs() {
+    subToggles.forEach(function (b) { b.setAttribute("aria-expanded", "false"); });
+  }
+
   function setNav(open) {
+    if (!open) closeSubs();
     if (!toggle || !nav) return;
     toggle.setAttribute("aria-expanded", String(open));
     nav.classList.toggle("is-open", open);
@@ -18,16 +25,25 @@
     toggle.addEventListener("click", function () {
       setNav(toggle.getAttribute("aria-expanded") !== "true");
     });
-    document.addEventListener("keydown", function (e) {
-      if (e.key === "Escape" && nav.classList.contains("is-open")) {
-        setNav(false);
-        toggle.focus();
-      }
-    });
     desktop.addEventListener("change", function () { setNav(false); });
   }
 
-  document.querySelectorAll("[data-sub-toggle]").forEach(function (btn) {
+  document.addEventListener("keydown", function (e) {
+    if (e.key !== "Escape") return;
+    if (nav && nav.classList.contains("is-open")) {
+      setNav(false);
+      toggle.focus();
+    } else {
+      closeSubs();
+    }
+  });
+
+  // Close an open submenu when clicking anywhere else.
+  document.addEventListener("click", function (e) {
+    if (!e.target.closest || !e.target.closest(".has-sub")) closeSubs();
+  });
+
+  subToggles.forEach(function (btn) {
     btn.addEventListener("click", function () {
       var open = btn.getAttribute("aria-expanded") === "true";
       btn.setAttribute("aria-expanded", String(!open));
@@ -76,7 +92,7 @@
       iframe.src = "https://www.google.com/maps?q=" + q + "&output=embed";
       iframe.title = "Mapa: ubicación de La Iglesia del Pueblo";
       iframe.loading = "lazy";
-      iframe.referrerPolicy = "no-referrer-when-downgrade";
+      iframe.referrerPolicy = "strict-origin-when-cross-origin";
       box.innerHTML = "";
       box.appendChild(iframe);
     });
