@@ -1,0 +1,85 @@
+{
+  "name": "La Iglesia del Pueblo",
+  "tagline": "Ven con nosotros y te haremos bien.",
+  "url": "https://laiglesiadelpueblo.org",
+  "founded": 1981,
+  "address": {
+    "street": "1600 Pasadena Blvd",
+    "city": "Pasadena",
+    "state": "TX",
+    "zip": "77502",
+    "full": "1600 Pasadena Blvd, Pasadena, TX 77502",
+    "maps_query": "1600+Pasadena+Blvd,+Pasadena,+TX+77502"
+  },
+  "phone": "713-920-1840",
+  "phone_href": "+17139201840",
+  "email": "info@lidp.org",
+  "giving_url": "https://tithe.ly/give?c=447289",
+  "social": {
+    "facebook": "https://www.facebook.com/LIDP1981/",
+    "instagram": "https://www.instagram.com/laiglesiadelpueblo81/",
+    "youtube": "https://www.youtube.com/@laiglesiadelpueblo81"
+  },
+  "services": [
+    {
+      "day": "Sábado",
+      "time": "8:00 a.m.",
+      "name": "Servicio de Oración",
+      "lang": "es"
+    },
+    {
+      "day": "Sábado",
+      "time": "7:00 p.m.",
+      "name": "Servicio General",
+      "lang": "es"
+    },
+    {
+      "day": "Domingo",
+      "time": "8:00 a.m.",
+      "name": "Servicio General",
+      "lang": "es"
+    },
+    {
+      "day": "Domingo",
+      "time": "10:00 a.m.",
+      "name": "Servicio General",
+      "lang": "es"
+    },
+    {
+      "day": "Domingo",
+      "time": "12:00 p.m.",
+      "name": "English Service",
+      "lang": "en"
+    }
+  ],
+  "ministries": [
+    {
+      "name": "Pueblo's Church",
+      "url": "https://puebloschurch.org",
+      "summary": "Nuestro ministerio en inglés. Servicio los domingos a las 12:00 p.m."
+    },
+    {
+      "name": "Escuela Cristiana Real de Pueblo",
+      "url": "https://www.myprcs.org",
+      "phone": "713-920-1308"
+    },
+    {
+      "name": "Radio Aleluya",
+      "url": "https://radioaleluya.org",
+      "phone": "713-589-1336"
+    },
+    {
+      "name": "Aleluya TV",
+      "url": "https://aleluyatv.org",
+      "phone": "713-589-1336"
+    }
+  ],
+  "redirects": {
+    "sobre-nosotros": "/historia/",
+    "multimedia-y-eventos": "/sermones/",
+    "adoracion": "/sermones/#adoracion",
+    "videos": "/sermones/#videos",
+    "calendario": "/visitanos/",
+    "pastoress": "/pastores/"
+  }
+}

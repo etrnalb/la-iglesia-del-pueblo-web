@@ -1,0 +1,85 @@
+<!--
+title: Inicio
+description: La Iglesia del Pueblo en Pasadena, Texas. Servicios en español los sábados y domingos, y en inglés los domingos a las 12:00 p.m. Ven con nosotros y te haremos bien.
+nav: inicio
+-->
+<section class="hero">
+  <picture class="hero__bg">
+    <source srcset="/assets/img/iglesia-fachada.webp" type="image/webp">
+    <img src="/assets/img/iglesia-fachada.jpg" alt="" width="1024" height="576" fetchpriority="high">
+  </picture>
+  <div class="container hero__content">
+    <p class="eyebrow">Pasadena, Texas · Desde 1981</p>
+    <h1 class="hero__title">Ven con nosotros<br><span>y te haremos bien.</span></h1>
+    <p class="hero__lead">¿Interesado en crecer en su vida espiritual, su relación con Dios o su conocimiento de la Biblia? Entonces bienvenido a La Iglesia del Pueblo. Somos personas comunes y corrientes sirviendo a un Dios extraordinario.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary btn--lg" href="/visitanos/">Planea tu visita</a>
+      <a class="btn btn--ghost btn--lg" href="/sermones/">Ver último mensaje</a>
+    </div>
+  </div>
+</section>
+
+<section class="times-band" aria-labelledby="horarios-titulo">
+  <div class="container times-band__inner">
+    <h2 id="horarios-titulo" class="times-band__title">Horarios de servicio</h2>
+    {{ services }}
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="sobre-titulo">
+  <div class="container">
+    <header class="section__header">
+      <p class="eyebrow">Sobre nosotros</p>
+      <h2 id="sobre-titulo" class="section__title">Conozca nuestras creencias y nuestro liderazgo</h2>
+    </header>
+    <div class="card-grid">
+      <a class="card card--link" href="/historia/">
+        <span class="card__num">01</span>
+        <h3 class="card__title">Historia</h3>
+        <p>De una pequeña iglesia en Shaver Street en 1981, conocida como “la cajita de mechas”, a una casa de adoración junto a la autopista 225.</p>
+      </a>
+      <a class="card card--link" href="/lo-que-creemos/">
+        <span class="card__num">02</span>
+        <h3 class="card__title">Lo que creemos</h3>
+        <p>La Biblia, Dios, Jesucristo, el Espíritu Santo y la Iglesia.</p>
+      </a>
+      <a class="card card--link" href="/pastores/">
+        <span class="card__num">03</span>
+        <h3 class="card__title">Pastores</h3>
+        <p>Conoce al Pastor Ruben Villarreal y al Pastor Roberto Ruben Villarreal.</p>
+      </a>
+      <a class="card card--link" href="/credo/">
+        <span class="card__num">04</span>
+        <h3 class="card__title">Credo</h3>
+        <p>El Credo de los Apóstoles: lo que confesamos juntos.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sermon-titulo">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <div>
+        <p class="eyebrow">Último mensaje</p>
+        <h2 id="sermon-titulo" class="section__title">Escucha la Palabra</h2>
+      </div>
+      <a class="link-arrow" href="/sermones/">Todos los sermones</a>
+    </header>
+    {{ featured:sermones }}
+  </div>
+</section>
+
+<section class="section section--dark" aria-labelledby="ministerios-titulo">
+  <div class="container">
+    <header class="section__header">
+      <p class="eyebrow">Ministerios</p>
+      <h2 id="ministerios-titulo" class="section__title">Llevando la Buena Nueva más allá de nuestras paredes</h2>
+    </header>
+    <div class="ministry-strip">
+      <a class="ministry-strip__item" href="/ministerios/#escuela"><img src="/assets/img/logo-prcs.jpg" alt="Escuela Cristiana Real de Pueblo" width="300" height="300" loading="lazy"></a>
+      <a class="ministry-strip__item ministry-strip__item--wide" href="/ministerios/#radio"><img src="/assets/img/logo-radio-aleluya.png" alt="Radio Aleluya" width="640" height="83" loading="lazy"></a>
+      <a class="ministry-strip__item ministry-strip__item--wide" href="/ministerios/#tv"><img src="/assets/img/logo-aleluya-tv.png" alt="Aleluya TV" width="640" height="93" loading="lazy"></a>
+    </div>
+  </div>
+</section>

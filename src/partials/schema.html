@@ -1,0 +1,22 @@
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Church",
+  "name": "{{ site.name }}",
+  "url": "{{ site.url }}",
+  "logo": "{{ site.url }}/assets/img/icon-512.png",
+  "image": "{{ site.url }}/assets/img/og-image.jpg",
+  "telephone": "{{ site.phone }}",
+  "email": "{{ site.email }}",
+  "foundingDate": "{{ site.founded }}",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "{{ site.address.street }}",
+    "addressLocality": "{{ site.address.city }}",
+    "addressRegion": "{{ site.address.state }}",
+    "postalCode": "{{ site.address.zip }}",
+    "addressCountry": "US"
+  },
+  "sameAs": ["{{ site.social.facebook }}", "{{ site.social.instagram }}", "{{ site.social.youtube }}"]
+}
+</script>

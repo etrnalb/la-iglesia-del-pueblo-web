@@ -1,0 +1,25 @@
+<!--
+  Este formulario abre el programa de correo del visitante con el mensaje ya escrito
+  (no hay servidor). Ver CONTENT-NOTES.md: "Formularios" para conectar un servicio real.
+-->
+<form class="form" data-mailto-form data-to="{{ site.email }}" data-subject="Mensaje desde el sitio web" novalidate>
+  <div class="form__row">
+    <label for="cf-nombre">Nombre</label>
+    <input id="cf-nombre" name="nombre" type="text" autocomplete="name" required maxlength="100">
+  </div>
+  <div class="form__row">
+    <label for="cf-correo">Correo electrónico</label>
+    <input id="cf-correo" name="correo" type="email" autocomplete="email" required maxlength="150">
+  </div>
+  <div class="form__row">
+    <label for="cf-telefono">Teléfono <span class="form__optional">(opcional)</span></label>
+    <input id="cf-telefono" name="telefono" type="tel" autocomplete="tel" maxlength="30">
+  </div>
+  <div class="form__row">
+    <label for="cf-mensaje">Mensaje</label>
+    <textarea id="cf-mensaje" name="mensaje" rows="5" required maxlength="2000"></textarea>
+  </div>
+  <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+  <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+  <noscript><p>También puedes escribirnos a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p></noscript>
+</form>

@@ -1,0 +1,65 @@
+# Content notes
+
+Content was copied from https://laiglesiadelpueblo.org on 2026-12-13.
+This file tracks what still needs the church's input and every wording change made to their text.
+
+## Preguntas para la iglesia (questions for the church)
+
+1. **English service time:** the home page says **12:00 p.m.** on Sunday, and the News page says **12:30 p.m.** The new site uses 12:00 p.m. (edit it in `data/site.json`). Which is right?
+2. **Visítanos page** on the old site lists only Sunday 8 & 10 a.m. and Saturday 7 p.m. The Calendario page also lists a **Saturday 8:00 a.m. prayer service**, which the new site includes. Is it still held?
+3. **Photo of Pastor Roberto Ruben Villarreal:** the old site has none, so the new site shows a placeholder. Please send one.
+4. **Logos:** we're using the logo PNG from the current site. Please send the original files (SVG/AI/high-res PNG) and any brand colors.
+5. **Photos:** real photos of services, worship, kids and ministries would make the site much warmer. The building photo is used now.
+6. **Contact email:** forms go to `info@lidp.org` (found on the current site). Is that still monitored? Should prayer requests go elsewhere?
+7. **Pueblo's Church (English ministry):** what short description should appear on the Ministries page?
+8. **Events/Calendar:** the old Calendario page only repeats service times. Do you want a real events calendar (for example, an embedded Google Calendar)?
+9. **School and radio text** said "durante los últimos quince/trece años", which is out of date. The new text says "desde entonces". OK?
+10. **News:** the second article's date reads "3 de julio del 201?" on the old site and was dropped. Know the year?
+11. **Prayer page:** the old page was empty. The new intro text and Filipenses 4:6 were added. Please approve or change them.
+
+## Formularios (forms)
+
+Contact and prayer forms currently open the visitor's email app with the message filled in (no server, nothing stored).
+To receive submissions directly, pick a form service the church controls (for example Formspree, Basin, or Netlify Forms), then:
+- set the form's `action` to the service URL and remove `data-mailto-form`,
+- add the service's origin to `form-action` in the CSP (`src/layout.html`),
+- have the security-auditor agent review it, since prayer requests are sensitive.
+
+## Wording fixes made to the church's text (please approve)
+
+### Lo que creemos
+| Original | New | Why |
+|---|---|---|
+| "Tu palabra es una luz para mis pies y una luz a mi camino" | "Lámpara es a mis pies tu palabra, y lumbrera a mi camino" (Salmos 119:105, RVR1960) | Machine translation; replaced with the standard Spanish Bible text |
+| "Cuanto más lo leemos, lo estudiemos y lo apliquemos, más reflejaremos nuestra vida más de Dios" | "Cuanto más la leemos, la estudiamos y la aplicamos, más reflejará nuestra vida a Dios" | Grammar |
+| "detalles o detalles" | "detalles" | Repeated word |
+| "Sostiene todo lo que está en Sus manos" | "Sostiene todo en Sus manos" | Clarity |
+| "Sostensor" | "Sustentador" | Not a Spanish word |
+| "JESUS CHRISTO" | "Jesucristo" | Spelling |
+| "sólo hay camino a Dios" | "sólo hay un camino a Dios" | Missing word |
+| "naturaleza de buceo" | "naturaleza divina" | Mistranslation ("divine" read as "diving") |
+| "se sienta a la diemiyos de Dios Padre" | "se sienta a la diestra de Dios Padre" | Garbled word |
+| "volverá … para aquellos … y establecer Su reinado" | "volverá … por aquellos …, y establecerá Su reinado" | Grammar |
+| "dondequiera ir" | "dondequiera que vayamos" | Grammar |
+| "con quien es" | "con quien Él es" | Clarity |
+| "no descuidemos nuestro encuentro juntos" | "no dejando de congregarnos" (Hebreos 10:25, RVR1960) | Standard Bible text |
+| "Es importante que nuestro crecimiento espiritual tenga comunión" | "Es importante para nuestro crecimiento espiritual tener comunión" | Grammar |
+| "siempre es, … ayudarnos" | "siempre es, … para ayudarnos" | Grammar |
+
+### Credo (Apostles' Creed)
+| Original | New |
+|---|---|
+| "Sufrida bajo Poncio Pilato" | "padeció bajo Poncio Pilato" |
+| "a juzgar a los rápidos y a los muertos" | "a juzgar a los vivos y a los muertos" ("quick" mistranslated) |
+| "Se levantó de entre los muertos" / "Y se sienta" / "De ahí vendrá" | "resucitó…" / "y está sentado" / "desde allí vendrá" (standard Spanish wording) |
+
+### Historia
+- "Iglesia de Pueblo" → "La Iglesia del Pueblo" (consistent name)
+- "pasando por su bicicleta" → "pasando en su bicicleta"
+- Hechos 5:42: "enseñar y y predicar" → "enseñar y predicar"
+
+### Pastores
+- Pastor Roberto's bio: "la Royal Christian School de Pueblo" → "la Escuela Cristiana Real de Pueblo" (same name as elsewhere)
+
+### Noticias
+- The Houston Chronicle photo is used only as the thumbnail for its own article, as on the old site. Don't reuse it elsewhere: the newspaper likely owns the copyright.

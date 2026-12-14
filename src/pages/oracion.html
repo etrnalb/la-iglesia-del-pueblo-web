@@ -1,0 +1,51 @@
+<!--
+title: Oración
+description: Envía tu petición de oración a La Iglesia del Pueblo. Nuestro equipo orará por ti. Servicio de oración los sábados a las 8:00 a.m.
+nav: oracion
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Oración</p>
+    <h1 class="page-hero__title">¿Cómo podemos orar por ti?</h1>
+    <p class="page-hero__lead">No tienes que cargarlo solo. Comparte tu petición y nuestro equipo orará por ti.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container prayer-grid">
+    <div>
+      <blockquote class="scripture scripture--large">
+        <p>“Por nada estéis afanosos, sino sean conocidas vuestras peticiones delante de Dios en toda oración y ruego, con acción de gracias.”</p>
+        <cite>Filipenses 4:6</cite>
+      </blockquote>
+      <div class="panel panel--flat">
+        <h2 class="panel__title">Servicio de oración</h2>
+        <p>Únete a nosotros los <strong>sábados a las 8:00 a.m.</strong> para orar juntos.</p>
+        <p>¿Prefieres hablar con alguien? Llámanos al <a href="tel:{{ site.phone_href }}">{{ site.phone }}</a>.</p>
+      </div>
+    </div>
+
+    <form class="form panel" data-mailto-form data-to="{{ site.email }}" data-subject="Petición de oración" novalidate>
+      <h2 class="panel__title">Petición de oración</h2>
+      <div class="form__row">
+        <label for="po-nombre">Nombre <span class="form__optional">(opcional)</span></label>
+        <input id="po-nombre" name="nombre" type="text" autocomplete="name" maxlength="100">
+      </div>
+      <div class="form__row">
+        <label for="po-correo">Correo electrónico <span class="form__optional">(opcional)</span></label>
+        <input id="po-correo" name="correo" type="email" autocomplete="email" maxlength="150">
+      </div>
+      <div class="form__row">
+        <label for="po-peticion">Tu petición</label>
+        <textarea id="po-peticion" name="peticion" rows="6" required maxlength="2000"></textarea>
+      </div>
+      <div class="form__check">
+        <input id="po-privado" name="privado" type="checkbox" value="Sí">
+        <label for="po-privado">Mantener mi petición confidencial (solo para los pastores)</label>
+      </div>
+      <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+      <button class="btn btn--primary" type="submit">Enviar petición</button>
+      <noscript><p>También puedes escribirnos a <a href="mailto:{{ site.email }}">{{ site.email }}</a>.</p></noscript>
+    </form>
+  </div>
+</section>

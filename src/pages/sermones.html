@@ -1,0 +1,54 @@
+<!--
+title: Sermones y multimedia
+description: Mira sermones completos del Pastor Ruben Villarreal, alabanza de Pueblo's Worship y videos especiales de La Iglesia del Pueblo.
+nav: media
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Multimedia</p>
+    <h1 class="page-hero__title">Sermones y alabanza</h1>
+    <p class="page-hero__lead">Predicaciones completas, adoración y momentos especiales de nuestra familia.</p>
+  </div>
+</section>
+
+<section class="section section--tight">
+  <div class="container">
+    {{ featured:sermones }}
+  </div>
+</section>
+
+<div class="tabs-bar">
+  <nav class="container tabs" aria-label="Secciones de multimedia">
+    <a href="#sermones">Sermones</a>
+    <a href="#adoracion">Adoración</a>
+    <a href="#videos">Videos</a>
+  </nav>
+</div>
+
+<section class="section" id="sermones" aria-labelledby="sermones-titulo">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <h2 id="sermones-titulo" class="section__title">Sermones</h2>
+      <a class="link-arrow" href="{{ site.social.youtube }}" target="_blank" rel="noopener noreferrer">Más en YouTube</a>
+    </header>
+    {{ media:sermones }}
+  </div>
+</section>
+
+<section class="section section--tint" id="adoracion" aria-labelledby="adoracion-titulo">
+  <div class="container">
+    <header class="section__header">
+      <h2 id="adoracion-titulo" class="section__title">Adoración</h2>
+    </header>
+    {{ media:adoracion }}
+  </div>
+</section>
+
+<section class="section" id="videos" aria-labelledby="videos-titulo">
+  <div class="container">
+    <header class="section__header">
+      <h2 id="videos-titulo" class="section__title">Videos especiales</h2>
+    </header>
+    {{ media:videos }}
+  </div>
+</section>

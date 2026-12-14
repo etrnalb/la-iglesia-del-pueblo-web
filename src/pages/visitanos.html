@@ -1,0 +1,49 @@
+<!--
+title: Visítanos
+description: Horarios de servicio, dirección y contacto de La Iglesia del Pueblo, 1600 Pasadena Blvd, Pasadena, TX 77502. Teléfono 713-920-1840.
+nav: visitanos
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Visítanos</p>
+    <h1 class="page-hero__title">Te estamos esperando</h1>
+    <p class="page-hero__lead">Ven tal como eres. Tendremos un tiempo de alabanza y adoración, y un estudio en profundidad de la Biblia.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container visit-grid">
+    <div class="panel">
+      <h2 class="panel__title">Horarios de servicio</h2>
+      {{ services }}
+    </div>
+
+    <div class="panel">
+      <h2 class="panel__title">Dirección y contacto</h2>
+      <address class="contact-list">
+        <p><strong>Dirección</strong><br>{{ site.address.street }}<br>{{ site.address.city }}, {{ site.address.state }} {{ site.address.zip }}</p>
+        <p><strong>Teléfono</strong><br><a href="tel:{{ site.phone_href }}">{{ site.phone }}</a></p>
+        <p><strong>Correo</strong><br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      </address>
+      <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ site.address.maps_query }}" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="map" data-map="{{ site.address.maps_query }}">
+      <button class="btn btn--ghost-dark" type="button" data-map-load>Mostrar mapa</button>
+      <p class="map__note">El mapa se carga desde Google Maps.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="contacto-titulo">
+  <div class="container container--narrow">
+    <header class="section__header">
+      <p class="eyebrow">Contacto</p>
+      <h2 id="contacto-titulo" class="section__title">Contacta con nosotros</h2>
+      <p>Escríbenos y te responderemos lo antes posible.</p>
+    </header>
+    {{> contact-form }}
+  </div>
+</section>

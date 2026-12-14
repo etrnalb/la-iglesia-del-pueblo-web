@@ -1,0 +1,36 @@
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="/" aria-label="{{ site.name }} — Inicio">
+      <picture>
+        <source srcset="/assets/img/logo.webp" type="image/webp">
+        <img src="/assets/img/logo.png" alt="{{ site.name }}" width="640" height="158">
+      </picture>
+    </a>
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-nav-toggle>
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span class="visually-hidden">Menú</span>
+    </button>
+
+    <nav class="site-nav" id="menu-principal" aria-label="Principal" data-nav>
+      <ul class="site-nav__list">
+        <li class="has-sub">
+          <button class="site-nav__link site-nav__sub-toggle" type="button" aria-expanded="false" data-sub-toggle{{ raw:nav.nosotros }}>
+            Nosotros <span class="chev" aria-hidden="true"></span>
+          </button>
+          <ul class="site-nav__sub">
+            <li><a href="/historia/">Historia</a></li>
+            <li><a href="/lo-que-creemos/">Lo que creemos</a></li>
+            <li><a href="/pastores/">Pastores</a></li>
+            <li><a href="/credo/">Credo</a></li>
+          </ul>
+        </li>
+        <li><a class="site-nav__link" href="/ministerios/"{{ raw:nav.ministerios }}>Ministerios</a></li>
+        <li><a class="site-nav__link" href="/sermones/"{{ raw:nav.media }}>Sermones</a></li>
+        <li><a class="site-nav__link" href="/visitanos/"{{ raw:nav.visitanos }}>Visítanos</a></li>
+        <li><a class="site-nav__link" href="/oracion/"{{ raw:nav.oracion }}>Oración</a></li>
+        <li><a class="btn btn--accent site-nav__cta" href="{{ site.giving_url }}" target="_blank" rel="noopener noreferrer">Donar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
