@@ -1,0 +1,52 @@
+<!--
+title: Prayer
+description: Send your prayer request to La Iglesia del Pueblo and Pueblo's Church. Our team will pray for you.
+nav: oracion
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Prayer</p>
+    <h1 class="page-hero__title">How can we pray for you?</h1>
+    <p class="page-hero__lead">You don't have to carry it alone. Share your request and our team will pray for you.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container prayer-grid">
+    <div>
+      <blockquote class="scripture scripture--large">
+        <p>“Be careful for nothing; but in every thing by prayer and supplication with thanksgiving let your requests be made known unto God.”</p>
+        <cite>Philippians 4:6</cite>
+      </blockquote>
+      <div class="panel panel--flat">
+        <h2 class="panel__title">Prayer service</h2>
+        <p>Join us {{ svc.prayer.day_en }} at <strong>{{ svc.prayer.time_en }}</strong> to pray together (in Spanish).</p>
+        <p>Would you rather talk with someone? Call us at <a href="tel:{{ site.phone_href }}">{{ site.phone }}</a>.</p>
+      </div>
+    </div>
+
+    <form class="form panel" data-mailto-form data-to="{{ site.prayer_email }}" data-subject="Prayer request" novalidate>
+      <h2 class="panel__title">Prayer request</h2>
+      <div class="form__row">
+        <label for="po-nombre">Name <span class="form__optional">(optional)</span></label>
+        <input id="po-nombre" name="nombre" type="text" autocomplete="name" maxlength="100">
+      </div>
+      <div class="form__row">
+        <label for="po-correo">Email <span class="form__optional">(optional)</span></label>
+        <input id="po-correo" name="correo" type="email" autocomplete="email" maxlength="150">
+      </div>
+      <div class="form__row">
+        <label for="po-peticion">Your request</label>
+        <textarea id="po-peticion" name="peticion" rows="6" required maxlength="2000"></textarea>
+      </div>
+      <div class="form__check">
+        <input id="po-privado" name="privado" type="checkbox" value="Yes">
+        <label for="po-privado">Please keep my request confidential</label>
+      </div>
+      <p class="form__hint">Your request is emailed to <a href="mailto:{{ site.prayer_email }}">{{ site.prayer_email }}</a> from your own email program. It is not stored on this website.</p>
+      <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+      <button class="btn btn--primary" type="submit">Send request</button>
+      <noscript><p>You can also email us at <a href="mailto:{{ site.prayer_email }}">{{ site.prayer_email }}</a>.</p></noscript>
+    </form>
+  </div>
+</section>

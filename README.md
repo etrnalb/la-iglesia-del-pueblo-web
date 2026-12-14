@@ -3,7 +3,7 @@
 New website for **La Iglesia del Pueblo**, 1600 Pasadena Blvd, Pasadena, TX 77502.
 It replaces the WordPress site at laiglesiadelpueblo.org with a fast, modern, mobile-friendly static site.
 
-- **Spanish-first**, with the English service called out (and room to add English pages later)
+- **Spanish-first, with full English pages** under `/en/` (Pueblo's Church). Every page has a language switch in the header.
 - **No build tools to install:** just Python 3 (already on macOS/Linux; on Windows, install it from python.org)
 - **Hosted free on GitHub Pages**, deployed automatically when `main` changes
 
@@ -23,15 +23,17 @@ python3 -m http.server -d dist 8000 # open http://localhost:8000
 |---|---|
 | Change service times, phone, email, address, social links, giving link | `data/site.json` |
 | Add a new sermon or worship video | Nothing: new uploads on **@laiglesiadelpueblo81** (Spanish) and **@puebloschurch** (English) are added automatically every 3 hours. To add one by hand, put `{ "id": "YouTubeID", "title": "…", "speaker": "…" }` in `data/media.json` |
-| Change a page's text | `src/pages/<page>.html` |
+| Change a page's text | `src/pages/<page>.html` (Spanish) or `src/pages/en/<page>.html` (English) |
+| Add an event | add it to `"events"` in `data/events.json` (copy `"_example"`). Times are Houston time, like `2027-01-23T19:00`. `"audience"`: `es`, `en` or `both`. Past events disappear on their own, and each event gets an "Add to my calendar" file |
 | Change the menu or footer | `src/partials/header.html`, `src/partials/footer.html` |
 | Change colors or fonts | the `:root` block at the top of `assets/css/styles.css` |
-| Add a page | copy an existing file in `src/pages/`, change the front matter, then link it from the header/footer |
+| Add a page | copy an existing file in `src/pages/` (and `src/pages/en/`), change the front matter, pair the two slugs in `data/site.json` → `translations`, then link it from the headers/footers (`header.html`, `header-en.html`, …) |
 
 ## Pages
 
-Inicio · Historia · Lo que creemos · Pastores · Credo · Ministerios · Sermones (Spanish sermons, English sermons, worship, videos) · Visítanos (times, map, contact) · Oración (prayer requests) · Noticias · 404.
-Old WordPress addresses (`/sobre-nosotros/`, `/calendario/`, `/adoracion/`, `/videos/`, `/multimedia-y-eventos/`) redirect to the new pages.
+Inicio · Historia · Lo que creemos · Pastores · Credo · Ministerios · Sermones (Spanish sermons, English sermons, worship, videos) · Eventos (upcoming events + weekly times) · Visítanos (times, map, contact) · Oración (prayer requests) · Noticias · 404.
+English: Home · History · What We Believe · Pastors · Creed · Ministries · Sermons · Events · Visit · Prayer · News, all under `/en/`.
+Old WordPress addresses (`/sobre-nosotros/`, `/calendario/` → Eventos, `/adoracion/`, `/videos/`, `/multimedia-y-eventos/`) redirect to the new pages.
 
 ## Automatic YouTube videos
 

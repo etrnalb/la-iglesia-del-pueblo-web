@@ -1,0 +1,85 @@
+<!--
+title: Home
+description: Pueblo's Church, the English ministry of La Iglesia del Pueblo in Pasadena, Texas. Join us {{ svc.english.day_en }} at {{ svc.english.time_en }}. Come with us and we will treat you well.
+nav: inicio
+-->
+<section class="hero">
+  <picture class="hero__bg">
+    <source srcset="/assets/img/iglesia-fachada.webp" type="image/webp">
+    <img src="/assets/img/iglesia-fachada.jpg" alt="" width="1024" height="576" fetchpriority="high">
+  </picture>
+  <div class="container hero__content">
+    <p class="eyebrow">Pasadena, Texas · Since 1981</p>
+    <h1 class="hero__title">Come with us<br><span>and we will treat you well.</span></h1>
+    <p class="hero__lead">Ordinary people serving an extraordinary God. English service {{ svc.english.day_en }} at {{ svc.english.time_en }}.</p>
+    <div class="hero__actions">
+      <a class="btn btn--primary btn--lg" href="/en/visit/">Plan your visit</a>
+      <a class="btn btn--ghost btn--lg" href="/en/sermons/">Watch the latest message</a>
+    </div>
+  </div>
+</section>
+
+<section class="times-band" aria-labelledby="times-title">
+  <div class="container times-band__inner">
+    <h2 id="times-title" class="times-band__title">Service times</h2>
+    {{ services }}
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="about-title">
+  <div class="container">
+    <header class="section__header">
+      <p class="eyebrow">About us</p>
+      <h2 id="about-title" class="section__title">Learn about our beliefs and meet our leadership</h2>
+    </header>
+    <div class="card-grid">
+      <a class="card card--link" href="/en/history/">
+        <span class="card__num">01</span>
+        <h3 class="card__title">History</h3>
+        <p>From a small church on Shaver Street in 1981 to our English ministry, started in 2014.</p>
+      </a>
+      <a class="card card--link" href="/en/what-we-believe/">
+        <span class="card__num">02</span>
+        <h3 class="card__title">What We Believe</h3>
+        <p>The Bible, God, Jesus Christ, the Holy Spirit and the Church.</p>
+      </a>
+      <a class="card card--link" href="/en/pastors/">
+        <span class="card__num">03</span>
+        <h3 class="card__title">Pastors</h3>
+        <p>Meet Pastor Ruben Villarreal and Pastor Roberto Ruben Villarreal.</p>
+      </a>
+      <a class="card card--link" href="/en/creed/">
+        <span class="card__num">04</span>
+        <h3 class="card__title">Creed</h3>
+        <p>The Apostles' Creed: what we confess together.</p>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="sermon-title">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <div>
+        <p class="eyebrow">Latest message</p>
+        <h2 id="sermon-title" class="section__title">Hear the Word</h2>
+      </div>
+      <a class="link-arrow" href="/en/sermons/">All sermons</a>
+    </header>
+    {{ featured:sermons_en }}
+  </div>
+</section>
+
+<section class="section section--dark" aria-labelledby="ministries-title">
+  <div class="container">
+    <header class="section__header">
+      <p class="eyebrow">Ministries</p>
+      <h2 id="ministries-title" class="section__title">Taking the Good News beyond our walls</h2>
+    </header>
+    <div class="ministry-strip">
+      <a class="ministry-strip__item" href="/en/ministries/#school"><img src="/assets/img/logo-prcs.jpg" alt="Pueblo's Royal Christian School" width="300" height="300" loading="lazy"></a>
+      <a class="ministry-strip__item ministry-strip__item--wide" href="/en/ministries/#radio"><img src="/assets/img/logo-radio-aleluya.png" alt="Radio Aleluya" width="640" height="83" loading="lazy"></a>
+      <a class="ministry-strip__item ministry-strip__item--wide" href="/en/ministries/#tv"><img src="/assets/img/logo-aleluya-tv.png" alt="Aleluya TV" width="640" height="93" loading="lazy"></a>
+    </div>
+  </div>
+</section>

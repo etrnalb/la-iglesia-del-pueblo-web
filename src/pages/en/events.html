@@ -1,0 +1,48 @@
+<!--
+title: Events
+description: Upcoming special events and weekly service times at La Iglesia del Pueblo and Pueblo's Church in Pasadena, Texas.
+nav: eventos
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Events</p>
+    <h1 class="page-hero__title">Events and calendar</h1>
+    <p class="page-hero__lead">What's coming up at our church. Tap “Add to my calendar” to save an event to your phone.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="upcoming-title">
+  <div class="container container--narrow">
+    <header class="section__header">
+      <h2 id="upcoming-title" class="section__title">Upcoming events</h2>
+    </header>
+    {{ events }}
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="weekly-title">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <div>
+        <p class="eyebrow">Every week</p>
+        <h2 id="weekly-title" class="section__title">Service times</h2>
+      </div>
+      <a class="link-arrow" href="/en/visit/">Get directions</a>
+    </header>
+    <div class="panel">
+      {{ services }}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="follow-title">
+  <div class="container container--narrow follow">
+    <h2 id="follow-title" class="section__title">Never miss an announcement</h2>
+    <p>We post the latest events and news on social media.</p>
+    <p class="follow__links">
+      <a class="btn btn--ghost-dark" href="{{ site.social_en.facebook }}" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a class="btn btn--ghost-dark" href="{{ site.social_en.instagram }}" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a class="btn btn--ghost-dark" href="{{ site.social_en.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </p>
+  </div>
+</section>

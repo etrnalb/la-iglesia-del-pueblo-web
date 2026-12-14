@@ -1,0 +1,19 @@
+{
+  "_comment": "Special events for /eventos/ and /en/events/. Past events are hidden automatically. Times are Houston time (America/Chicago), 24-hour 'YYYY-MM-DDTHH:MM'. 'audience': 'es' (Spanish site only), 'en' (English site only) or 'both'. 'title'/'description' take {\"es\": ..., \"en\": ...}. Weekly services come from data/site.json and don't go here.",
+  "_example": {
+    "id": "noche-de-alabanza-2027-01",
+    "title": {
+      "es": "Noche de Alabanza",
+      "en": "Worship Night"
+    },
+    "start": "2027-01-23T19:00",
+    "end": "2027-01-23T21:00",
+    "location": "La Iglesia del Pueblo, 1600 Pasadena Blvd",
+    "description": {
+      "es": "Una noche de alabanza y adoración para toda la familia.",
+      "en": "An evening of praise and worship for the whole family."
+    },
+    "audience": "both"
+  },
+  "events": []
+}

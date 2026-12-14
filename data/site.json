@@ -1,8 +1,11 @@
 {
   "name": "La Iglesia del Pueblo",
+  "name_en": "Pueblo's Church",
   "tagline": "Ven con nosotros y te haremos bien.",
+  "tagline_en": "Come with us and we will treat you well.",
   "url": "https://laiglesiadelpueblo.org",
   "founded": 1981,
+  "timezone": "America/Chicago",
   "address": {
     "street": "1600 Pasadena Blvd",
     "city": "Pasadena",
@@ -23,6 +26,11 @@
     "youtube": "https://www.youtube.com/@laiglesiadelpueblo81",
     "youtube_en": "https://www.youtube.com/@puebloschurch"
   },
+  "social_en": {
+    "facebook": "https://www.facebook.com/PueblosChurch",
+    "instagram": "https://www.instagram.com/puebloschurch/",
+    "youtube": "https://www.youtube.com/@puebloschurch"
+  },
   "youtube_channels": {
     "es": {
       "id": "UC1ooyIcnZIKahQVwpqpfJdw",
@@ -35,13 +43,28 @@
   },
   "services": [
     {
+      "key": "english_online",
+      "day": "Jueves",
+      "time": "7:00 p.m.",
+      "name": "Servicio en línea (inglés)",
+      "lang": "en",
+      "days": "jueves",
+      "day_en": "Thursdays",
+      "day_label_en": "Thursday",
+      "name_en": "Online Service",
+      "time_en": "7:00 PM"
+    },
+    {
       "key": "prayer",
       "day": "Sábado",
       "time": "8:00 a.m.",
       "name": "Servicio de Oración",
       "lang": "es",
       "days": "sábados",
-      "day_en": "Saturdays"
+      "day_en": "Saturdays",
+      "day_label_en": "Saturday",
+      "name_en": "Prayer Service (Spanish)",
+      "time_en": "8:00 AM"
     },
     {
       "key": "saturday",
@@ -50,7 +73,10 @@
       "name": "Servicio General",
       "lang": "es",
       "days": "sábados",
-      "day_en": "Saturdays"
+      "day_en": "Saturdays",
+      "day_label_en": "Saturday",
+      "name_en": "Spanish Service",
+      "time_en": "7:00 PM"
     },
     {
       "key": "sunday_early",
@@ -59,7 +85,10 @@
       "name": "Servicio General",
       "lang": "es",
       "days": "domingos",
-      "day_en": "Sundays"
+      "day_en": "Sundays",
+      "day_label_en": "Sunday",
+      "name_en": "Spanish Service",
+      "time_en": "8:00 AM"
     },
     {
       "key": "sunday",
@@ -68,7 +97,10 @@
       "name": "Servicio General",
       "lang": "es",
       "days": "domingos",
-      "day_en": "Sundays"
+      "day_en": "Sundays",
+      "day_label_en": "Sunday",
+      "name_en": "Spanish Service",
+      "time_en": "10:00 AM"
     },
     {
       "key": "english",
@@ -77,7 +109,10 @@
       "name": "English Service",
       "lang": "en",
       "days": "domingos",
-      "day_en": "Sundays"
+      "day_en": "Sundays",
+      "day_label_en": "Sunday",
+      "name_en": "English Service",
+      "time_en": "12:00 PM"
     }
   ],
   "ministries": {
@@ -108,12 +143,25 @@
       "phone_href": "+17135891336"
     }
   },
+  "translations": {
+    "index": "index",
+    "historia": "history",
+    "lo-que-creemos": "what-we-believe",
+    "pastores": "pastors",
+    "credo": "creed",
+    "ministerios": "ministries",
+    "sermones": "sermons",
+    "eventos": "events",
+    "visitanos": "visit",
+    "oracion": "prayer",
+    "noticias": "news"
+  },
   "redirects": {
     "sobre-nosotros": "/historia/",
     "multimedia-y-eventos": "/sermones/",
     "adoracion": "/sermones/#adoracion",
     "videos": "/sermones/#videos",
-    "calendario": "/visitanos/",
+    "calendario": "/eventos/",
     "pastoress": "/pastores/"
   }
 }

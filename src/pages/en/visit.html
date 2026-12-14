@@ -1,0 +1,55 @@
+<!--
+title: Visit
+description: Service times, address and contact information for La Iglesia del Pueblo and Pueblo's Church, {{ site.address.full }}. Phone {{ site.phone }}.
+nav: visitanos
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Visit</p>
+    <h1 class="page-hero__title">We're expecting you</h1>
+    <p class="page-hero__lead">Come as you are. Join us for an engaging time of praise and worship and an in-depth study of the Bible.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container visit-grid">
+    <div class="panel">
+      <h2 class="panel__title">Service times</h2>
+      {{ services }}
+    </div>
+
+    <div class="panel">
+      <h2 class="panel__title">Address and contact</h2>
+      <address class="contact-list">
+        <p><strong>Address</strong><br>{{ site.address.street }}<br>{{ site.address.city }}, {{ site.address.state }} {{ site.address.zip }}</p>
+        <p><strong>Phone</strong><br><a href="tel:{{ site.phone_href }}">{{ site.phone }}</a></p>
+        <p><strong>Email</strong><br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
+      </address>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="map" data-map="{{ site.address.maps_query }}">
+      <p class="map__place">
+        <span class="map__pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+        <span><strong>{{ site.address.street }}</strong>{{ site.address.city }}, {{ site.address.state }} {{ site.address.zip }}</span>
+      </p>
+      <div class="map__actions">
+        <button class="btn btn--ghost-dark" type="button" data-map-load>Show map</button>
+        <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ site.address.maps_query }}" target="_blank" rel="noopener noreferrer">Get directions</a>
+      </div>
+      <p class="map__note">The map loads from Google Maps when you tap “Show map”.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="contact-title">
+  <div class="container container--narrow">
+    <header class="section__header">
+      <p class="eyebrow">Contact</p>
+      <h2 id="contact-title" class="section__title">Get in touch</h2>
+      <p>Send us a message and we'll get back to you as soon as we can.</p>
+    </header>
+    {{> contact-form }}
+  </div>
+</section>

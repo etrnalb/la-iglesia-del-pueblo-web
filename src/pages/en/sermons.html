@@ -1,0 +1,68 @@
+<!--
+title: Sermons and media
+description: Watch full sermons from Pastor Ruben Villarreal in English and Spanish, worship from Pueblo's Worship, and special videos from La Iglesia del Pueblo.
+nav: media
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Media</p>
+    <h1 class="page-hero__title">Sermons and worship</h1>
+    <p class="page-hero__lead">Full messages, worship and special moments from our church family.</p>
+  </div>
+</section>
+
+<div class="tabs-bar">
+  <nav class="container tabs" aria-label="Media sections">
+    <a href="#english">Sermons</a>
+    <a href="#spanish">En español</a>
+    <a href="#worship">Worship</a>
+    <a href="#videos">Videos</a>
+  </nav>
+</div>
+
+<section class="section" id="english" aria-labelledby="english-title">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <div>
+        <p class="eyebrow">Pueblo's Church</p>
+        <h2 id="english-title" class="section__title">Sermons in English</h2>
+        <p>Join us {{ svc.english.day_en }} at {{ svc.english.time_en }} for our English service.</p>
+      </div>
+      <a class="link-arrow" href="{{ site.social_en.youtube }}" target="_blank" rel="noopener noreferrer">More on YouTube</a>
+    </header>
+    {{ media:sermons_en:6 }}
+  </div>
+</section>
+
+<section class="section section--tint" id="spanish" aria-labelledby="spanish-title">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <div>
+        <p class="eyebrow" lang="es">La Iglesia del Pueblo</p>
+        <h2 id="spanish-title" class="section__title">Sermons in Spanish</h2>
+      </div>
+      <a class="link-arrow" href="{{ site.social.youtube }}" target="_blank" rel="noopener noreferrer">More on YouTube</a>
+    </header>
+    <div lang="es">{{ media:sermones:6 }}</div>
+  </div>
+</section>
+
+<section class="section" id="worship" aria-labelledby="worship-title">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <h2 id="worship-title" class="section__title">Worship</h2>
+      <a class="link-arrow" href="{{ site.social.youtube }}" target="_blank" rel="noopener noreferrer">More on YouTube</a>
+    </header>
+    <div lang="es">{{ media:adoracion:6 }}</div>
+  </div>
+</section>
+
+<section class="section section--tint" id="videos" aria-labelledby="videos-title">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <h2 id="videos-title" class="section__title">Special videos</h2>
+      <a class="link-arrow" href="{{ site.social.youtube }}" target="_blank" rel="noopener noreferrer">More on YouTube</a>
+    </header>
+    <div lang="es">{{ media:videos:6 }}</div>
+  </div>
+</section>

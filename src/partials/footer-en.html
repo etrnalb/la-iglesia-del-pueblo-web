@@ -1,0 +1,43 @@
+<footer class="site-footer">
+  <div class="container site-footer__grid">
+    <div class="site-footer__brand">
+      <img src="/assets/img/logo.png" alt="{{ site.name }}" width="640" height="158" loading="lazy">
+      <p>{{ site.name_en }} is the English ministry of {{ site.name }}. We are ordinary people serving an extraordinary God.</p>
+      <ul class="social" aria-label="Social media">
+        <li><a href="{{ site.social_en.facebook }}" target="_blank" rel="noopener noreferrer" aria-label="Facebook">{{> icon-facebook }}</a></li>
+        <li><a href="{{ site.social_en.instagram }}" target="_blank" rel="noopener noreferrer" aria-label="Instagram">{{> icon-instagram }}</a></li>
+        <li><a href="{{ site.social_en.youtube }}" target="_blank" rel="noopener noreferrer" aria-label="YouTube">{{> icon-youtube }}</a></li>
+      </ul>
+    </div>
+
+    <div>
+      <h2 class="site-footer__heading">Service times</h2>
+      {{ services:compact }}
+    </div>
+
+    <div>
+      <h2 class="site-footer__heading">Visit us</h2>
+      <address>
+        <a href="https://www.google.com/maps/dir/?api=1&amp;destination={{ site.address.maps_query }}" target="_blank" rel="noopener noreferrer">{{ site.address.street }}<br>{{ site.address.city }}, {{ site.address.state }} {{ site.address.zip }}</a><br>
+        <a href="tel:{{ site.phone_href }}">{{ site.phone }}</a><br>
+        <a href="mailto:{{ site.email }}">{{ site.email }}</a>
+      </address>
+    </div>
+
+    <div>
+      <h2 class="site-footer__heading">Explore</h2>
+      <ul class="site-footer__links">
+        <li><a href="/en/history/">History</a></li>
+        <li><a href="/en/what-we-believe/">What We Believe</a></li>
+        <li><a href="/en/sermons/">Sermons</a></li>
+        <li><a href="/en/events/">Events</a></li>
+        <li><a href="/en/news/">News</a></li>
+        <li><a href="/" hreflang="es" lang="es">Español</a></li>
+        <li><a href="{{ site.giving_url }}" target="_blank" rel="noopener noreferrer">Give</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="container site-footer__bottom">
+    <p>© {{ year }} {{ site.name }} · Pasadena, Texas · Since {{ site.founded }}</p>
+  </div>
+</footer>

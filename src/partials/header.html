@@ -7,6 +7,8 @@
       </picture>
     </a>
 
+    {{ raw:page.switch }}
+
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-nav-toggle>
       <span class="nav-toggle__bars" aria-hidden="true"></span>
       <span class="visually-hidden">Menú</span>
@@ -27,6 +29,7 @@
         </li>
         <li><a class="site-nav__link" href="/ministerios/"{{ raw:nav.ministerios }}>Ministerios</a></li>
         <li><a class="site-nav__link" href="/sermones/"{{ raw:nav.media }}>Sermones</a></li>
+        <li><a class="site-nav__link" href="/eventos/"{{ raw:nav.eventos }}>Eventos</a></li>
         <li><a class="site-nav__link" href="/visitanos/"{{ raw:nav.visitanos }}>Visítanos</a></li>
         <li><a class="site-nav__link" href="/oracion/"{{ raw:nav.oracion }}>Oración</a></li>
         <li><a class="btn btn--accent site-nav__cta" href="{{ site.giving_url }}" target="_blank" rel="noopener noreferrer">Donar</a></li>

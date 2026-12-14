@@ -2,6 +2,21 @@
 (function () {
   "use strict";
 
+  var EN = document.documentElement.lang === "en";
+  var T = EN ? {
+    video: "YouTube video",
+    map: "Map: location of La Iglesia del Pueblo",
+    invalid: "Please check the highlighted fields.",
+    yes: "Yes",
+    opening: "Opening your email program… If it doesn't open, email us at "
+  } : {
+    video: "Video de YouTube",
+    map: "Mapa: ubicación de La Iglesia del Pueblo",
+    invalid: "Por favor revisa los campos marcados.",
+    yes: "Sí",
+    opening: "Abriendo tu programa de correo… Si no se abre, escríbenos a "
+  };
+
   /* ---------- Mobile navigation ---------- */
   var toggle = document.querySelector("[data-nav-toggle]");
   var nav = document.querySelector("[data-nav]");
@@ -61,7 +76,7 @@
 
     var iframe = document.createElement("iframe");
     iframe.src = "https://www.youtube-nocookie.com/embed/" + id + "?autoplay=1&rel=0";
-    iframe.title = btn.getAttribute("data-title") || "Video de YouTube";
+    iframe.title = btn.getAttribute("data-title") || T.video;
     iframe.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture";
     iframe.allowFullscreen = true;
     iframe.referrerPolicy = "strict-origin-when-cross-origin";
@@ -90,7 +105,7 @@
       var q = encodeURIComponent(box.getAttribute("data-map").replace(/\+/g, " "));
       var iframe = document.createElement("iframe");
       iframe.src = "https://www.google.com/maps?q=" + q + "&output=embed";
-      iframe.title = "Mapa: ubicación de La Iglesia del Pueblo";
+      iframe.title = T.map;
       iframe.loading = "lazy";
       iframe.referrerPolicy = "strict-origin-when-cross-origin";
       box.innerHTML = "";
@@ -112,7 +127,7 @@
         if (!ok && !firstBad) firstBad = el;
       });
       if (firstBad) {
-        status.textContent = "Por favor revisa los campos marcados.";
+        status.textContent = T.invalid;
         status.classList.add("is-error");
         firstBad.focus();
         return;
@@ -121,7 +136,7 @@
       var lines = [];
       form.querySelectorAll("input, textarea").forEach(function (el) {
         if (el.type === "checkbox") {
-          if (el.checked) lines.push(el.labels[0].textContent.trim() + ": Sí");
+          if (el.checked) lines.push(el.labels[0].textContent.trim() + ": " + T.yes);
         } else if (el.value.trim()) {
           var label = el.labels[0].childNodes[0].textContent.trim();
           lines.push(label + ": " + el.value.trim());
@@ -133,9 +148,21 @@
         "&body=" + encodeURIComponent(lines.join("\n\n"));
 
       status.classList.remove("is-error");
-      status.textContent = "Abriendo tu programa de correo… Si no se abre, escríbenos a " + form.getAttribute("data-to") + ".";
+      status.textContent = T.opening + form.getAttribute("data-to") + ".";
       window.location.href = href;
     });
+  });
+
+  /* ---------- Events: hide ones that ended after the site was built ---------- */
+  document.querySelectorAll("[data-events]").forEach(function (box) {
+    var now = Date.now();
+    var left = 0;
+    box.querySelectorAll("[data-end]").forEach(function (item) {
+      var end = Date.parse(item.getAttribute("data-end"));
+      if (end && end < now) item.hidden = true; else left++;
+    });
+    var empty = box.querySelector("[data-events-empty]");
+    if (empty && !left) empty.hidden = false;
   });
 
   /* ---------- Media tabs: highlight the section in view ---------- */

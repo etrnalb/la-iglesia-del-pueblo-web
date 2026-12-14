@@ -1,0 +1,70 @@
+<!--
+title: Ministries
+description: The ministries of La Iglesia del Pueblo: Pueblo's Church, Pueblo's Royal Christian School, Radio Aleluya and Aleluya TV channel 30.1.
+nav: ministerios
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Ministries</p>
+    <h1 class="page-hero__title">Taking the Good News to Pasadena and the world</h1>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container ministry-list">
+    <article class="ministry" id="puebloschurch">
+      <div class="ministry__logo"><img src="/assets/img/pueblos-church-icon.png" alt="Pueblo's Church logo" width="160" height="160" loading="lazy"></div>
+      <div class="ministry__body">
+        <h2 class="ministry__name">Pueblo's Church</h2>
+        <p>The English ministry of La Iglesia del Pueblo. Join us {{ svc.english.day_en }} at {{ svc.english.time_en }} in person, or {{ svc.english_online.day_en }} at {{ svc.english_online.time_en }} online.</p>
+        <p class="ministry__links"><a class="link-arrow" href="/en/visit/">Plan your visit</a></p>
+      </div>
+    </article>
+
+    <article class="ministry" id="iglesia">
+      <div class="ministry__logo ministry__logo--text" lang="es">La Iglesia del Pueblo</div>
+      <div class="ministry__body">
+        <h2 class="ministry__name" lang="es">La Iglesia del Pueblo</h2>
+        <p>Our Spanish-speaking congregation, founded in 1981. We want to be a place where every person and family can grow and flourish in the knowledge and faith of our Lord Jesus Christ, and come to know God's wonderful plan for their lives.</p>
+        <p class="ministry__links"><a class="link-arrow" href="/" hreflang="es">Sitio en español</a></p>
+      </div>
+    </article>
+
+    <article class="ministry" id="school">
+      <div class="ministry__logo"><img src="/assets/img/logo-prcs.jpg" alt="Pueblo's Royal Christian School logo" width="300" height="300" loading="lazy"></div>
+      <div class="ministry__body">
+        <h2 class="ministry__name">Pueblo's Royal Christian School</h2>
+        <p>Pueblo's Royal Christian School was founded in 1999 by Pastor Roberto Ruben Villarreal, with the purpose of not only teaching students the subjects required by the state of Texas, but also instructing them in the path of our Lord Jesus Christ. Since then, it has served the community of Pasadena and the surrounding areas.</p>
+        <p class="ministry__links">
+          <a href="tel:{{ site.ministries.escuela.phone_href }}">{{ site.ministries.escuela.phone }}</a>
+          <a class="link-arrow" href="{{ site.ministries.escuela.url }}" target="_blank" rel="noopener noreferrer">{{ site.ministries.escuela.display_url }}</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="ministry" id="radio">
+      <div class="ministry__logo"><img src="/assets/img/logo-radio-aleluya.png" alt="Radio Aleluya logo" width="640" height="83" loading="lazy"></div>
+      <div class="ministry__body">
+        <h2 class="ministry__name">Radio Aleluya</h2>
+        <p>Radio Aleluya went on the air in March 2001. Since then, it has ministered 24 hours a day, 7 days a week, not only to the city of Houston and the surrounding areas, but also to a large part of Southeast Texas and to many parts of the world online.</p>
+        <p class="ministry__links">
+          <a href="tel:{{ site.ministries.radio.phone_href }}">{{ site.ministries.radio.phone }}</a>
+          <a class="link-arrow" href="{{ site.ministries.radio.url }}" target="_blank" rel="noopener noreferrer">{{ site.ministries.radio.display_url }}</a>
+        </p>
+      </div>
+    </article>
+
+    <article class="ministry" id="tv">
+      <div class="ministry__logo"><img src="/assets/img/logo-aleluya-tv.png" alt="Aleluya TV logo" width="640" height="93" loading="lazy"></div>
+      <div class="ministry__body">
+        <h2 class="ministry__name">Aleluya TV · Channel 30.1</h2>
+        <p>Aleluya TV, channel 30.1, officially began broadcasting on January 1, 2012. With preaching, original and special programming, and music videos 24 hours a day, Aleluya TV is taking the Good News of Jesus Christ to the city of Houston, and to the world online.</p>
+        <p>Interested in having a program on Aleluya TV? Give us a call or visit our website.</p>
+        <p class="ministry__links">
+          <a href="tel:{{ site.ministries.tv.phone_href }}">{{ site.ministries.tv.phone }}</a>
+          <a class="link-arrow" href="{{ site.ministries.tv.url }}" target="_blank" rel="noopener noreferrer">{{ site.ministries.tv.display_url }}</a>
+        </p>
+      </div>
+    </article>
+  </div>
+</section>

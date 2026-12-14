@@ -1,0 +1,39 @@
+<header class="site-header" data-header>
+  <div class="container site-header__inner">
+    <a class="brand" href="/en/" aria-label="{{ site.name_en }} — Home">
+      <picture>
+        <source srcset="/assets/img/logo.webp" type="image/webp">
+        <img src="/assets/img/logo.png" alt="{{ site.name }}" width="640" height="158">
+      </picture>
+    </a>
+
+    {{ raw:page.switch }}
+
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-nav-toggle>
+      <span class="nav-toggle__bars" aria-hidden="true"></span>
+      <span class="visually-hidden">Menu</span>
+    </button>
+
+    <nav class="site-nav" id="menu-principal" aria-label="Main" data-nav>
+      <ul class="site-nav__list">
+        <li class="has-sub">
+          <button class="site-nav__link site-nav__sub-toggle" type="button" aria-expanded="false" data-sub-toggle{{ raw:nav.nosotros }}>
+            About <span class="chev" aria-hidden="true"></span>
+          </button>
+          <ul class="site-nav__sub">
+            <li><a href="/en/history/"{{ raw:sub.historia }}>History</a></li>
+            <li><a href="/en/what-we-believe/"{{ raw:sub.lo-que-creemos }}>What We Believe</a></li>
+            <li><a href="/en/pastors/"{{ raw:sub.pastores }}>Pastors</a></li>
+            <li><a href="/en/creed/"{{ raw:sub.credo }}>Creed</a></li>
+          </ul>
+        </li>
+        <li><a class="site-nav__link" href="/en/ministries/"{{ raw:nav.ministerios }}>Ministries</a></li>
+        <li><a class="site-nav__link" href="/en/sermons/"{{ raw:nav.media }}>Sermons</a></li>
+        <li><a class="site-nav__link" href="/en/events/"{{ raw:nav.eventos }}>Events</a></li>
+        <li><a class="site-nav__link" href="/en/visit/"{{ raw:nav.visitanos }}>Visit</a></li>
+        <li><a class="site-nav__link" href="/en/prayer/"{{ raw:nav.oracion }}>Prayer</a></li>
+        <li><a class="btn btn--accent site-nav__cta" href="{{ site.giving_url }}" target="_blank" rel="noopener noreferrer">Give</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>

@@ -1,21 +1,21 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="{{ page.lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' https://i.ytimg.com data:; frame-src https://www.youtube-nocookie.com https://www.google.com; connect-src 'self'; form-action 'self' mailto:; base-uri 'self'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>{{ page.title }} | {{ site.name }}</title>
+  <title>{{ page.title }} | {{ page.brand }}</title>
   <meta name="description" content="{{ page.description }}">
   {{ raw:page.seo }}
   <meta name="theme-color" content="#0b1d33">
 
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="{{ site.name }}">
-  <meta property="og:title" content="{{ page.title }} | {{ site.name }}">
+  <meta property="og:site_name" content="{{ page.brand }}">
+  <meta property="og:title" content="{{ page.title }} | {{ page.brand }}">
   <meta property="og:description" content="{{ page.description }}">
   <meta property="og:image" content="{{ site.url }}/assets/img/og-image.jpg">
-  <meta property="og:locale" content="es_US">
+  <meta property="og:locale" content="{{ page.locale }}">
   <meta name="twitter:card" content="summary_large_image">
 
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/img/favicon-32.png">
@@ -30,7 +30,7 @@
   {{> schema }}
 </head>
 <body>
-  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+  <a class="skip-link" href="#contenido">{{ page.skip }}</a>
   {{> header }}
   <main id="contenido" tabindex="-1">
     {{> __content }}

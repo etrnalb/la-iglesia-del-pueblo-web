@@ -1,0 +1,48 @@
+<!--
+title: Eventos
+description: Próximos eventos especiales y horarios semanales de La Iglesia del Pueblo en Pasadena, Texas.
+nav: eventos
+-->
+<section class="page-hero">
+  <div class="container">
+    <p class="eyebrow">Eventos</p>
+    <h1 class="page-hero__title">Eventos y calendario</h1>
+    <p class="page-hero__lead">Lo que viene en La Iglesia del Pueblo. Toca “Agregar a mi calendario” para guardar un evento en tu teléfono.</p>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="proximos-titulo">
+  <div class="container container--narrow">
+    <header class="section__header">
+      <h2 id="proximos-titulo" class="section__title">Próximos eventos</h2>
+    </header>
+    {{ events }}
+  </div>
+</section>
+
+<section class="section section--tint" aria-labelledby="semana-titulo">
+  <div class="container">
+    <header class="section__header section__header--row">
+      <div>
+        <p class="eyebrow">Cada semana</p>
+        <h2 id="semana-titulo" class="section__title">Horarios de servicio</h2>
+      </div>
+      <a class="link-arrow" href="/visitanos/">Cómo llegar</a>
+    </header>
+    <div class="panel">
+      {{ services }}
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="redes-titulo">
+  <div class="container container--narrow follow">
+    <h2 id="redes-titulo" class="section__title">No te pierdas ningún anuncio</h2>
+    <p>Publicamos los eventos y avisos más recientes en nuestras redes sociales.</p>
+    <p class="follow__links">
+      <a class="btn btn--ghost-dark" href="{{ site.social.facebook }}" target="_blank" rel="noopener noreferrer">Facebook</a>
+      <a class="btn btn--ghost-dark" href="{{ site.social.instagram }}" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a class="btn btn--ghost-dark" href="{{ site.social.youtube }}" target="_blank" rel="noopener noreferrer">YouTube</a>
+    </p>
+  </div>
+</section>
