@@ -16,7 +16,7 @@ Static, Spanish-first website for La Iglesia del Pueblo (Pasadena, TX). No frame
 - `dist/` is generated — never edit it, never commit it
 
 ## Template tokens
-`{{ site.phone }}` (escaped value) · `{{ svc.english.time }}` (service by key) · `{{ json:site.name }}` (JSON-LD) · `{{> partial }}` · `{{ media:sermones }}` / `{{ media:sermones:6 }}` · `{{ featured:sermones }}` · `{{ services }}` / `{{ services:compact }}`
+`{{ site.phone }}` (escaped value) · `{{ svc.english.time }}` (service by key) · `{{ json:site.name }}` (JSON-LD) · `{{> partial }}` · `{{ media:sermones }}` / `{{ media:sermones:6 }}` / `{{ media:sermones:rest }}` · `{{ featured:sermones }}` · `{{ services }}` / `{{ services:compact }}`
 
 ## Rules
 - Mobile first; no horizontal scroll at 360px.

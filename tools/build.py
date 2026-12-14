@@ -11,6 +11,7 @@ Template syntax (deliberately tiny):
   {{> header }}                 include src/partials/header.html
   {{ media:sermones }}          grid of videos from data/media.json
   {{ media:sermones:6 }}        only the first N videos
+  {{ media:sermones:rest }}     all but the first (when the first is shown as featured)
   {{ featured:sermones }}       large player for the newest video (lazy-loaded)
   {{ featured:sermones:eager }} same, for when it is at the top of the page
   {{ services }}                service-times list
@@ -96,10 +97,7 @@ def media_list(media: dict, key: str) -> list:
     return items
 
 
-def render_media(media: dict, key: str, limit: int | None) -> str:
-    items = media_list(media, key)
-    if limit is not None:
-        items = items[:limit]
+def render_grid(items: list) -> str:
     cards = "\n".join(render_video_card(v) for v in items)
     return f'<div class="video-grid">\n{cards}\n</div>'
 
@@ -181,12 +179,15 @@ def render(text: str, ctx: dict, partials: dict, depth: int = 0) -> str:
         parts = name.split(":")
         kind = parts[0]
         if kind == "media" and len(parts) in (2, 3):
-            limit = None
+            items = media_list(ctx["media"], parts[1])
             if len(parts) == 3:
-                if not parts[2].isdigit():
-                    raise TemplateError(f"bad limit in {m.group(0)}")
-                limit = int(parts[2])
-            return render_media(ctx["media"], parts[1], limit)
+                if parts[2] == "rest":          # everything after the featured (first) video
+                    items = items[1:]
+                elif parts[2].isdigit():
+                    items = items[: int(parts[2])]
+                else:
+                    raise TemplateError(f"bad option in {m.group(0)}")
+            return render_grid(items)
         if kind == "featured" and len(parts) in (2, 3):
             return render_featured(ctx["media"], parts[1], parts[2:] == ["eager"])
         if name in ("services", "services:compact"):

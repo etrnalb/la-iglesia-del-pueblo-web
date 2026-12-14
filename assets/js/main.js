@@ -94,6 +94,7 @@
       iframe.loading = "lazy";
       iframe.referrerPolicy = "strict-origin-when-cross-origin";
       box.innerHTML = "";
+      box.classList.add("is-loaded");
       box.appendChild(iframe);
     });
   });

@@ -25,14 +25,20 @@ nav: visitanos
         <p><strong>Teléfono</strong><br><a href="tel:{{ site.phone_href }}">{{ site.phone }}</a></p>
         <p><strong>Correo</strong><br><a href="mailto:{{ site.email }}">{{ site.email }}</a></p>
       </address>
-      <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ site.address.maps_query }}" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
     </div>
   </div>
 
   <div class="container">
     <div class="map" data-map="{{ site.address.maps_query }}">
-      <button class="btn btn--ghost-dark" type="button" data-map-load>Mostrar mapa</button>
-      <p class="map__note">El mapa se carga desde Google Maps.</p>
+      <p class="map__place">
+        <span class="map__pin" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22" focusable="false"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg></span>
+        <span><strong>{{ site.address.street }}</strong>{{ site.address.city }}, {{ site.address.state }} {{ site.address.zip }}</span>
+      </p>
+      <div class="map__actions">
+        <button class="btn btn--ghost-dark" type="button" data-map-load>Mostrar mapa</button>
+        <a class="btn btn--primary" href="https://www.google.com/maps/dir/?api=1&amp;destination={{ site.address.maps_query }}" target="_blank" rel="noopener noreferrer">Cómo llegar</a>
+      </div>
+      <p class="map__note">El mapa se carga desde Google Maps al tocar “Mostrar mapa”.</p>
     </div>
   </div>
 </section>
