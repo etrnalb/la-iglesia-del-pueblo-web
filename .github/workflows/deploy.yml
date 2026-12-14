@@ -1,6 +1,9 @@
 name: Deploy to GitHub Pages
 
-# Runs when main changes. Enable once: Settings → Pages → Source: "GitHub Actions".
+# Runs when main changes, once Pages is turned on:
+#   1. Settings → Pages → Source: "GitHub Actions"
+#      (Pages needs a public repo, or a paid GitHub plan for private repos)
+#   2. Settings → Secrets and variables → Actions → Variables → New: PAGES_ENABLED = true
 on:
   push:
     branches: [main]
@@ -17,6 +20,7 @@ concurrency:
 
 jobs:
   build:
+    if: vars.PAGES_ENABLED == 'true'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
