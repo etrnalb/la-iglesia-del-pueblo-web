@@ -389,4 +389,3 @@ body.nav-open { overflow: hidden; }
 .follow__links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.6rem; }
 .notfound-en { margin-top: 2rem; font-size: var(--fs-base, 1rem); }
 .notfound-en a { color: var(--c-cyan-500); }
-@media (min-width: 760px) { .times-band .services { grid-template-columns: repeat(3, 1fr); } }

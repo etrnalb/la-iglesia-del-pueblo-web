@@ -5,7 +5,7 @@ This file tracks what still needs the church's input and every wording change ma
 
 ## Preguntas para la iglesia (questions for the church)
 
-1. **English service time:** the home page says **12:00 p.m.** on Sunday, and the News page says **12:30 p.m.** On puebloschurch.org, the footer says 12:00 p.m., the Calendar page says 12:30 p.m. and Visit Us says "12:30am". The new site uses 12:00 p.m. (edit it in `data/site.json`). Which is right?
+1. ✅ **Answered 2026-12-13: Sunday 12:00 p.m.** **English service time:** the home page says **12:00 p.m.** on Sunday, and the News page says **12:30 p.m.** On puebloschurch.org, the footer says 12:00 p.m., the Calendar page says 12:30 p.m. and Visit Us says "12:30am". The new site uses 12:00 p.m. (edit it in `data/site.json`). Which is right?
 2. **Visítanos page** on the old site lists only Sunday 8 & 10 a.m. and Saturday 7 p.m. The Calendario page also lists a **Saturday 8:00 a.m. prayer service**, which the new site includes. Is it still held?
 3. **Photo of Pastor Roberto Ruben Villarreal:** now uses a screenshot of a photo taken in the Radio Aleluya studio (added 2026-12-13). Please confirm the church is OK using it, and send the original file if you have it (sharper than a screenshot).
 4. **Logos:** we're using the logo PNG from the current site. Please send the original files (SVG/AI/high-res PNG) and any brand colors.
@@ -20,8 +20,8 @@ This file tracks what still needs the church's input and every wording change ma
 13. **Name spelling:** the history page says "Roberto **Rubén** Villarreal"; the bios say "Ruben". Which is correct?
 14. **Tú or usted?** The home page mixes "Conozca… su vida" (usted) with "Ven… te haremos bien" (tú). Should the site use one form throughout?
 15. **Historia wording:** "El siguiente servicio las únicas personas allí eran…" reads better as "En el siguiente servicio, las únicas personas allí eran…". OK to change?
-17. **Thursday online service:** puebloschurch.org lists "Thursdays Online: 7:00pm". The new site shows it (Spanish and English). Is it still held, and where do people watch it (Facebook, YouTube)?
-18. **Pastor Ruben's title:** the Spanish bio says he is **co-pastor** with his father; the English bio on puebloschurch.org says **Senior Pastor**. The English page uses "Senior Pastor" and the Spanish page "Co-pastor". Which is current?
+17. ✅ **Answered 2026-12-13: no longer held; removed from the site.** **Thursday online service:** puebloschurch.org lists "Thursdays Online: 7:00pm". The new site shows it (Spanish and English). Is it still held, and where do people watch it (Facebook, YouTube)?
+18. ✅ **Answered 2026-12-13: Pastor Ruben is the Senior Pastor; both languages updated.** **Pastor Ruben's title:** the Spanish bio says he is **co-pastor** with his father; the English bio on puebloschurch.org says **Senior Pastor**. The English page uses "Senior Pastor" and the Spanish page "Co-pastor". Which is current?
 19. **English pages:** the Pueblo's Church site had no text for Prayer, Visit or Events; those English pages were written new, translated from the Spanish pages. Please review them. The English History page combines the Pueblo's Church history with a translation of the Spanish history.
 20. **puebloschurch.org:** once the English pages are approved, that domain could point to `/en/` on the new site. OK?
 16. **Sermon videos:** the Spanish channel often has 2-3 uploads of the same sermon (Saturday live, Sunday 10 a.m. live, pre-recorded). The site keeps the newest one. Is there a version you prefer to show?
@@ -81,4 +81,4 @@ To receive submissions directly, pick a form service the church controls (for ex
 - Pastor Ruben's bio: "Houston Texas" → "Houston, Texas"; split into two paragraphs. Pastor Roberto's English bio is translated from the Spanish one.
 - Ministries: "For the last fifteen/thirteen years" → "Since then" (same as the Spanish pages, question 9).
 - News: the Chronicle excerpts are replaced by a short summary in our own words, with a link to the article.
-
+- Pastor Ruben's Spanish bio (confirmed by the church, 2026-12-13): "Co-pastor" → "Pastor principal"; "Actualmente es co-pastor de La Iglesia del Pueblo, junto con su padre" → "Actualmente es el pastor principal de La Iglesia del Pueblo y de Pueblo's Church".

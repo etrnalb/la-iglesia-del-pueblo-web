@@ -43,18 +43,6 @@
   },
   "services": [
     {
-      "key": "english_online",
-      "day": "Jueves",
-      "time": "7:00 p.m.",
-      "name": "Servicio en línea (inglés)",
-      "lang": "en",
-      "days": "jueves",
-      "day_en": "Thursdays",
-      "day_label_en": "Thursday",
-      "name_en": "Online Service",
-      "time_en": "7:00 PM"
-    },
-    {
       "key": "prayer",
       "day": "Sábado",
       "time": "8:00 a.m.",
