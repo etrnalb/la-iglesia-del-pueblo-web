@@ -24,6 +24,7 @@ This file tracks what still needs the church's input and every wording change ma
 18. ✅ **Answered 2026-12-13: Pastor Ruben is the Senior Pastor; both languages updated.** **Pastor Ruben's title:** the Spanish bio says he is **co-pastor** with his father; the English bio on puebloschurch.org says **Senior Pastor**. The English page uses "Senior Pastor" and the Spanish page "Co-pastor". Which is current?
 19. **English pages:** the Pueblo's Church site had no text for Prayer, Visit or Events; those English pages were written new, translated from the Spanish pages. Please review them. The English History page combines the Pueblo's Church history with a translation of the Spanish history.
 20. **puebloschurch.org:** once the English pages are approved, that domain could point to `/en/` on the new site. OK?
+21. **Pueblo's Church logo:** the English pages use the white script logo and the tab icon from puebloschurch.org (added 2026-12-13). Please send the original files if you have them.
 16. **Sermon videos:** the Spanish channel often has 2-3 uploads of the same sermon (Saturday live, Sunday 10 a.m. live, pre-recorded). The site keeps the newest one. Is there a version you prefer to show?
 
 ## Formularios (forms)

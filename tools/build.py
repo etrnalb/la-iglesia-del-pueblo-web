@@ -415,9 +415,11 @@ def seo_links(site_url: str, path: str, slug: str, alternates: dict) -> str:
 
 
 LANG_INFO = {
-    "es": {"locale": "es_US", "skip": "Saltar al contenido", "switch_label": "English",
+    "es": {"favicon": "/assets/img/favicon-32.png", "touch_icon": "/assets/img/apple-touch-icon.png",
+           "locale": "es_US", "skip": "Saltar al contenido", "switch_label": "English",
            "switch_lang": "en", "switch_title": "Read this page in English"},
-    "en": {"locale": "en_US", "skip": "Skip to content", "switch_label": "Español",
+    "en": {"favicon": "/assets/img/favicon-pueblos-32.png", "touch_icon": "/assets/img/apple-touch-icon-pueblos.png",
+           "locale": "en_US", "skip": "Skip to content", "switch_label": "Español",
            "switch_lang": "es", "switch_title": "Leer esta página en español"},
 }
 
@@ -476,6 +478,7 @@ def main() -> int:
                 "events": events,
                 "page": {**meta, "path": path, "lang": lang, "locale": info["locale"],
                          "skip": info["skip"], "home": page_path(lang, "index"),
+                         "favicon": info["favicon"], "touch_icon": info["touch_icon"],
                          "brand": site["name_en"] if lang == "en" else site["name"],
                          "seo": seo_links(site["url"], path, slug, alternates),
                          "switch": switch},
