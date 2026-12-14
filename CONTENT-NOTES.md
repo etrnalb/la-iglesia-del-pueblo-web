@@ -7,7 +7,7 @@ This file tracks what still needs the church's input and every wording change ma
 
 1. **English service time:** the home page says **12:00 p.m.** on Sunday, and the News page says **12:30 p.m.** The new site uses 12:00 p.m. (edit it in `data/site.json`). Which is right?
 2. **Visítanos page** on the old site lists only Sunday 8 & 10 a.m. and Saturday 7 p.m. The Calendario page also lists a **Saturday 8:00 a.m. prayer service**, which the new site includes. Is it still held?
-3. **Photo of Pastor Roberto Ruben Villarreal:** the old site has none, so the new site shows a placeholder. Please send one.
+3. **Photo of Pastor Roberto Ruben Villarreal:** now uses a screenshot of a photo taken in the Radio Aleluya studio (added 2026-12-13). Please confirm the church is OK using it, and send the original file if you have it (sharper than a screenshot).
 4. **Logos:** we're using the logo PNG from the current site. Please send the original files (SVG/AI/high-res PNG) and any brand colors.
 5. **Photos:** real photos of services, worship, kids and ministries would make the site much warmer. The building photo is used now.
 6. **Contact email:** forms go to `info@lidp.org` (found on the current site). Is that still monitored? Should prayer requests go elsewhere?
